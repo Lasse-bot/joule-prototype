@@ -1,0 +1,7 @@
+﻿line14:   intro: 'Bezüglich des SCT bin auf dem folgenden Stand:',
+line45:         { label: 'Disruption Analysis', action: 'disruption' },
+line64:       type: 'recommendation',
+line80: - Natural Language Processing für Kundenkommunikation`,
+line82:     {
+line117: 
+line148: 

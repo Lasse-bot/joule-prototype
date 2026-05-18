@@ -1,0 +1,23 @@
+﻿line14:   intro: 'Bezüglich des SCT bin auf dem folgenden Stand:',
+line23:       promptText: 'Welche Dokumente soll ich für die Analyse verwenden?',
+line43:       introText: 'Was möchten Sie als nächstes tun?',
+line57: habe ich folgende Empfehlungen für Sie:
+line60: Insbesondere die Bereiche Cloud-Integration, KI-gestützte Prozesse und
+line61: Nutzererfahrung bieten signifikante Verbesserungsmöglichkeiten.`,
+line66:       fullText: `Die Migration zu einer Cloud-First Architektur sollte oberste Priorität haben.
+line67: Dies ermöglicht bessere Skalierbarkeit, reduzierte Infrastrukturkosten und
+line68: schnellere Entwicklungszyklen. Empfohlene Maßnahmen:
+line71: - Einführung von Infrastructure as Code`,
+line76:       fullText: `Die Integration von KI-Funktionalitäten in bestehende Prozesse bietet
+line79: - Predictive Analytics für bessere Entscheidungsfindung
+line80: - Natural Language Processing für Kundenkommunikation`,
+line85:       fullText: `Eine nutzerzentrierte Überarbeitung der Benutzeroberfläche kann die
+line86: Akzeptanz und Effizienz deutlich steigern. Empfohlene Maßnahmen:
+line87: - Durchführung von User Research und Usability Tests
+line89: - Mobile-First Ansatz für alle neuen Features`,
+line94:       fullText: `Die Einführung agiler Methoden kann die Liefergeschwindigkeit und
+line95: Qualität erheblich verbessern. Kernpunkte der Transformation:
+line96: - Einführung von Scrum oder SAFe Framework
+line98: - Etablierung regelmäßiger Retrospektiven und Verbesserungszyklen`,
+line103: export const PM_QUESTION = 'Ich plane die roadmap für den SCT (Sales Configuration Tool) und möchte wissen, was aktuell auf der Roadmap steht und welche strategischen Empfehlungen du mir geben kannst.'
+line105: export const REDIRECT_REPLY = 'diese Funktion ist aktuelle noch nicht belegt, bitte Drücke auf Disruption Analysis'

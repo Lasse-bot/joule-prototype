@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* SAP '72' font — load via Google Fonts or CDN if available, fallback to Inter */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html, body, #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: '72', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background: #F7F7F7;
+    color: #1D2D3E;
+    overflow: hidden;
+  }
+}
+
+@layer components {
+  /* Exact Joule gradient for welcome screen */
+  .joule-welcome-gradient {
+    background: linear-gradient(180deg, #5D36FF 6.46%, #A100C2 93.76%);
+  }
+
+  /* Header/panel top bar */
+  .joule-header-gradient {
+    background: linear-gradient(180deg, #5D36FF 0%, #6431FA 100%);
+  }
+
+  /* Input field */
+  .joule-input-field {
+    background: #FFFFFF;
+    border: 2px solid #5D36FF;
+    box-shadow: 0px 0px 2px rgba(93, 54, 255, 0.16), 0px 4px 8px rgba(93, 54, 255, 0.16);
+    border-radius: 20px;
+  }
+
+  /* Send button */
+  .joule-send-btn {
+    background: #5D36FF;
+    border: 1px solid #5D36FF;
+    border-radius: 24px;
+  }
+
+  /* Message bubble — Joule assistant */
+  .joule-bubble {
+    background: #EFF1F2;
+    border: 1px solid #EFF1F2;
+    border-radius: 8px 8px 8px 0px;
+  }
+
+  /* User message bubble */
+  .joule-user-bubble {
+    background: rgba(93, 54, 255, 0.10);
+    border-radius: 8px 8px 0px 8px;
+  }
+
+  /* Thin scrollbar */
+  .scrollbar-thin::-webkit-scrollbar { width: 4px; }
+  .scrollbar-thin::-webkit-scrollbar-track { background: transparent; }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background: #D9D9D9;
+    border-radius: 2px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb:hover { background: #b0b0c0; }
+}

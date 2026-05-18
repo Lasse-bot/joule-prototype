@@ -1,0 +1,2 @@
+﻿line14:   intro: 'Bezüglich des SCT bin auf dem folgenden Stand:',
+hex: 20 20 69 6E 74 72 6F 3A 20 27 42 65 7A C3 BC 67 6C 69 63 68 20 64 65 73 20 53 43 54 20 62 69 6E 20 61 75 66 20 64 65 6D 20 66 6F 6C 67 65 6E 64 65 6E 20 53 74 61 6E 64 3A 27 2C

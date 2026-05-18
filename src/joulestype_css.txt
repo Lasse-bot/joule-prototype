@@ -1,0 +1,14045 @@
+/* Frame 1 */
+
+position: relative;
+width: 2331px;
+height: 6323px;
+
+
+
+/* Header Buttons/Fullscreen */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+
+position: absolute;
+width: 36px;
+height: 36px;
+left: 1635px;
+top: 242px;
+
+
+
+/* Fullscreen */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px;
+isolation: isolate;
+
+width: 36px;
+height: 36px;
+min-height: 36px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Icon
+
+full, screen, arrow
+*/
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0.06%;
+bottom: 0%;
+
+background: #FFFFFF;
+
+
+/* Attention Badge
+
+<p>This is a base component for a main component and should not be used directly.</p>
+*/
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px 5px;
+gap: 10px;
+
+position: absolute;
+display: none;
+width: 12px;
+height: 12px;
+right: -2px;
+top: -2px;
+
+/* Assistant/sapAssistant_Color2 */
+background: #A100C2;
+border: 1px solid #FFFFFF;
+border-radius: 16px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Joule welcome screen */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+position: absolute;
+width: 1600px;
+height: 900px;
+left: 178px;
+top: 0px;
+overflow-y: scroll;
+
+/* Main/sapBaseColor
+
+FFFFFF
+*/
+background: #FFFFFF;
+/* CxD/Grey/XL */
+box-shadow: 0px 0px 2px rgba(91, 115, 139, 0.16), 0px 32px 64px rgba(91, 115, 139, 0.16);
+border-radius: 16px;
+
+
+/* Panel Header */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+padding: 0px;
+
+width: 1600px;
+height: 56px;
+
+background: linear-gradient(180deg, #5D36FF 0%, #6431FA 100%);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Title */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px 0px 0px 4px;
+
+margin: 0 auto;
+width: 1512px;
+height: 36px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Menu */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px 4px 0px 0px;
+
+width: 40px;
+height: 36px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Header Buttons */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px;
+isolation: isolate;
+
+width: 36px;
+height: 36px;
+min-height: 36px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Icon
+
+menu, hamburger menu, main menu
+*/
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 12.5%;
+bottom: 12.5%;
+
+background: #FFFFFF;
+
+
+/* Attention Badge
+
+<p>This is a base component for a main component and should not be used directly.</p>
+*/
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px 5px;
+gap: 10px;
+
+position: absolute;
+display: none;
+width: 12px;
+height: 12px;
+right: -2px;
+top: -2px;
+
+/* Assistant/sapAssistant_Color2 */
+background: #A100C2;
+border: 1px solid #FFFFFF;
+border-radius: 16px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Joule icon (being evaluated - not in dev) */
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Message */
+
+width: 43px;
+height: 18px;
+
+/* LargeText/LHAuto/Bold
+
+sapFontLargeSize 16
+*/
+font-family: '72';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 18px;
+
+/* Main/sapBaseColor */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Tool Bar */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+align-items: center;
+padding: 10px 8px 10px 0px;
+gap: 8px;
+
+margin: 0 auto;
+width: 88px;
+height: 56px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Reset Conversation
+
+<p>Use Icon Buttons with well known icon metaphors and tooltips. Ensure a touch area with 44px (Cozy) / 32px (Compact). This can be achieved via spacing.</p>
+*/
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px;
+gap: 6px;
+
+display: none;
+width: 36px;
+height: 36px;
+min-height: 36px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Fullscreen */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+
+width: 36px;
+height: 36px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Fullscreen */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px;
+isolation: isolate;
+
+width: 36px;
+height: 36px;
+min-height: 36px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Icon
+
+exit, fullscreen, arrow
+*/
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: -0.02%;
+right: 0.05%;
+top: -0.02%;
+bottom: 0%;
+
+background: #FFFFFF;
+
+
+/* Attention Badge
+
+<p>This is a base component for a main component and should not be used directly.</p>
+*/
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px 5px;
+gap: 10px;
+
+position: absolute;
+display: none;
+width: 12px;
+height: 12px;
+right: -2px;
+top: -2px;
+
+/* Assistant/sapAssistant_Color2 */
+background: #A100C2;
+border: 1px solid #FFFFFF;
+border-radius: 16px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Overflow */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px;
+
+display: none;
+width: 36px;
+height: 36px;
+min-height: 36px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Close */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px;
+isolation: isolate;
+
+width: 36px;
+height: 36px;
+min-height: 36px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Icon
+
+<p>reject, close, remove, cancel, x, decline</p>
+*/
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 18.8%;
+right: 18.8%;
+top: 18.86%;
+bottom: 18.73%;
+
+background: #FFFFFF;
+
+
+/* Attention Badge
+
+<p>This is a base component for a main component and should not be used directly.</p>
+*/
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px 5px;
+gap: 10px;
+
+position: absolute;
+display: none;
+width: 12px;
+height: 12px;
+right: -2px;
+top: -2px;
+
+/* Assistant/sapAssistant_Color2 */
+background: #A100C2;
+border: 1px solid #FFFFFF;
+border-radius: 16px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Welcome message - fullscreen */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+align-items: center;
+padding: 174px 400px 8px;
+gap: 202px;
+isolation: isolate;
+
+width: 1600px;
+height: 628px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* Panel - gradient */
+
+position: absolute;
+width: 1600px;
+height: 628px;
+left: 0px;
+top: 0px;
+overflow-y: scroll;
+
+background: linear-gradient(180deg, #5D36FF 6.46%, #A100C2 93.76%);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* BG - white (default) */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Containters/App Background (F7F7F7) */
+background: #F7F7F7;
+
+
+/* Intro - 6 */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+overflow-y: scroll;
+
+background: linear-gradient(180deg, #6135FE 0%, #A100C2 100%);
+
+
+/* Sparkling icon (animated) */
+
+margin: 0 auto;
+width: 120px;
+height: 120.96px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Diamond */
+
+position: absolute;
+left: 20%;
+right: 11.67%;
+top: 30.83%;
+bottom: 1.67%;
+
+background: #FFFFFF;
+
+
+/* Star 3 */
+
+position: absolute;
+left: 77%;
+right: 8.25%;
+top: 16.75%;
+bottom: 68.75%;
+
+background: #FFFFFF;
+
+
+/* Star 2 */
+
+position: absolute;
+left: 24%;
+right: 54.25%;
+top: 0%;
+bottom: 78.25%;
+
+background: #FFFFFF;
+
+
+/* Star 1 */
+
+position: absolute;
+left: 6.5%;
+right: 79%;
+top: 21.75%;
+bottom: 63.5%;
+
+background: #FFFFFF;
+
+
+/* Welcome message */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: flex-end;
+align-items: flex-start;
+padding: 0px 16px;
+gap: 4px;
+
+margin: 0 auto;
+width: 800px;
+height: 134px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+z-index: 2;
+
+
+/* Hello [name] */
+
+width: 162px;
+height: 30px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 300;
+font-size: 20px;
+line-height: 30px;
+/* identical to box height, or 150% */
+display: flex;
+align-items: center;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* joule animated text */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 10px;
+
+width: 359px;
+height: 60px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* How can I */
+
+width: 176px;
+height: 60px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 300;
+font-size: 42px;
+line-height: 60px;
+/* identical to box height, or 143% */
+display: flex;
+align-items: center;
+letter-spacing: -1px;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Joule text animation */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 10px;
+
+width: 77px;
+height: 60px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* help */
+
+width: 77px;
+height: 60px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 300;
+font-size: 42px;
+line-height: 60px;
+/* identical to box height, or 143% */
+display: flex;
+align-items: center;
+letter-spacing: -1px;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* you? */
+
+width: 86px;
+height: 60px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 300;
+font-size: 42px;
+line-height: 60px;
+/* identical to box height, or 143% */
+display: flex;
+align-items: center;
+letter-spacing: -1px;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Help text message */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+width: 840px;
+height: 36px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Joule message fullscreen */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 8px 16px;
+gap: 10px;
+
+width: 436px;
+max-width: 840px;
+height: 36px;
+
+background: #EFF1F2;
+border: 1px solid #EFF1F2;
+border-radius: 8px 8px 8px 0px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Message text */
+
+width: 404px;
+height: 20px;
+
+/* Fiori Next Alpha (CUX) /14 */
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+/* identical to box height, or 143% */
+
+/* Text/Titles and Text (32363A) */
+color: #32363A;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Quick links */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 23px;
+
+display: none;
+width: 381px;
+height: 20px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Frame 1511076970 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 800px;
+height: 216px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* content */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 8px 16px 7px;
+gap: 16px;
+
+width: 800px;
+min-width: 416px;
+max-width: 1200px;
+height: 112px;
+overflow-y: scroll;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 1511076969 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 768px;
+height: 97px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Text message/ Joule */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+width: 768px;
+max-width: 768px;
+height: 37px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Joule message bubble */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 8px 16px;
+
+width: 101px;
+max-width: 768px;
+height: 37px;
+
+background: #EFF1F2;
+border: 1px solid #EFF1F2;
+border-radius: 8px 8px 8px 0px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* copy */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+align-items: center;
+padding: 0px 16px;
+
+display: none;
+width: 352px;
+height: 24px;
+
+border-radius: 0px 0px 8px 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Here is a message se */
+
+width: 69px;
+height: 21px;
+
+/* MediumText/LH1.5Wrap/Regular
+
+sapFontSize 14 sapContent_LineHeight, wrapping, multi line
+*/
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 21px;
+/* identical to box height, or 150% */
+
+color: #1D2D3E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Quick replies */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 8px 2px;
+gap: 8px;
+
+width: 768px;
+max-width: 768px;
+height: 44px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 1511076952 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+align-items: flex-start;
+align-content: flex-start;
+padding: 0px;
+gap: 8px;
+
+width: 764px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Quick replies - row */
+
+width: 132px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Button/Quick reply */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 8px;
+gap: 4px;
+
+position: absolute;
+width: 132px;
+height: 28px;
+left: 0px;
+top: 0px;
+
+/* Main/sapBaseColor
+
+FFFFFF
+*/
+background: #FFFFFF;
+/* CxD/Blue/S */
+box-shadow: 0px 0px 2px rgba(27, 144, 255, 0.16), 0px 4px 8px rgba(27, 144, 255, 0.16);
+border-radius: 16px;
+
+
+/* Maximum size - 32 characters with space */
+
+width: 116px;
+height: 20px;
+
+/* CxD/Standard */
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+/* identical to box height, or 143% */
+text-align: center;
+
+/* Button/Lite/sapButton_Lite_Hover_TextColor */
+color: #0064D9;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Quick replies - row */
+
+width: 132px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Button/Quick reply */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 8px;
+gap: 4px;
+
+position: absolute;
+width: 132px;
+height: 28px;
+left: 140px;
+top: 0px;
+
+/* Main/sapBaseColor
+
+FFFFFF
+*/
+background: #FFFFFF;
+/* CxD/Blue/S */
+box-shadow: 0px 0px 2px rgba(27, 144, 255, 0.16), 0px 4px 8px rgba(27, 144, 255, 0.16);
+border-radius: 16px;
+
+
+/* Maximum size - 32 characters with space */
+
+width: 116px;
+height: 20px;
+
+/* CxD/Standard */
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+/* identical to box height, or 143% */
+text-align: center;
+
+/* Button/Lite/sapButton_Lite_Hover_TextColor */
+color: #0064D9;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Quick replies - row */
+
+width: 132px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Button/Quick reply */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 8px;
+gap: 4px;
+
+position: absolute;
+width: 132px;
+height: 28px;
+left: 280px;
+top: 0px;
+
+/* Main/sapBaseColor
+
+FFFFFF
+*/
+background: #FFFFFF;
+/* CxD/Blue/S */
+box-shadow: 0px 0px 2px rgba(27, 144, 255, 0.16), 0px 4px 8px rgba(27, 144, 255, 0.16);
+border-radius: 16px;
+
+
+/* Maximum size - 32 characters with space */
+
+width: 116px;
+height: 20px;
+
+/* CxD/Standard */
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+/* identical to box height, or 143% */
+text-align: center;
+
+/* Button/Lite/sapButton_Lite_Hover_TextColor */
+color: #0064D9;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Quick replies - row */
+
+width: 132px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Button/Quick reply */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 8px;
+gap: 4px;
+
+position: absolute;
+width: 132px;
+height: 28px;
+left: 420px;
+top: 0px;
+
+/* Main/sapBaseColor
+
+FFFFFF
+*/
+background: #FFFFFF;
+/* CxD/Blue/S */
+box-shadow: 0px 0px 2px rgba(27, 144, 255, 0.16), 0px 4px 8px rgba(27, 144, 255, 0.16);
+border-radius: 16px;
+
+
+/* Maximum size - 32 characters with space */
+
+width: 116px;
+height: 20px;
+
+/* CxD/Standard */
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+/* identical to box height, or 143% */
+text-align: center;
+
+/* Button/Lite/sapButton_Lite_Hover_TextColor */
+color: #0064D9;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Quick replies - row */
+
+width: 132px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* Button/Quick reply */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 8px;
+gap: 4px;
+
+position: absolute;
+width: 132px;
+height: 28px;
+left: 560px;
+top: 0px;
+
+/* Main/sapBaseColor
+
+FFFFFF
+*/
+background: #FFFFFF;
+/* CxD/Blue/S */
+box-shadow: 0px 0px 2px rgba(27, 144, 255, 0.16), 0px 4px 8px rgba(27, 144, 255, 0.16);
+border-radius: 16px;
+
+
+/* Maximum size - 32 characters with space */
+
+width: 116px;
+height: 20px;
+
+/* CxD/Standard */
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+/* identical to box height, or 143% */
+text-align: center;
+
+/* Button/Lite/sapButton_Lite_Hover_TextColor */
+color: #0064D9;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Input field */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: flex-end;
+padding: 16px 16px 12px;
+
+width: 800px;
+min-width: 416px;
+max-width: 800px;
+height: 72px;
+max-height: 482px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Input area */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 8px;
+
+width: 768px;
+height: 44px;
+
+/* Input/Standard/sapField_Hover_Background
+
+FFFFFF
+*/
+background: #FFFFFF;
+border: 2px solid #5D36FF;
+/* Joule_InputField_dropshadow_purple
+
+Drop shadow of Joule&#39;s purple input field
+*/
+box-shadow: 0px 0px 2px rgba(93, 54, 255, 0.16), 0px 4px 8px rgba(93, 54, 255, 0.16);
+border-radius: 20px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Text */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 5px 0px 7px 8px;
+gap: 10px;
+isolation: isolate;
+
+width: 686px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Donec elit porta gravida commodotome. */
+
+width: 678px;
+height: 16px;
+
+/* MediumText/LHAuto/Regular
+
+sapFontSize 14, button, input, text, control
+*/
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 16px;
+/* identical to box height */
+display: flex;
+align-items: center;
+
+/* Input/Standard/sapField_TextColor */
+color: #131E29;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+z-index: 0;
+
+
+/* Blinking Cursor */
+
+position: absolute;
+width: 1px;
+height: 18px;
+left: 257px;
+top: 3px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Cursor */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Grey/Grey8 */
+background: #223548;
+
+
+/* Actions */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 66px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Icon Button
+
+<p>Use Icon Buttons with well known icon metaphors and tooltips. Ensure a touch area with 44px (Cozy) / 32px (Compact). This can be achieved via spacing.</p>
+*/
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px 6px;
+gap: 6px;
+
+width: 28px;
+height: 26px;
+min-height: 26px;
+
+border-radius: 24px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Icon
+
+<p>reject, close, remove, cancel, x, decline</p>
+*/
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 18.8%;
+right: 18.8%;
+top: 18.86%;
+bottom: 18.73%;
+
+/* Shell/sapShell_InteractiveBorderColor
+
+758ca4
+*/
+background: #556B81;
+
+
+/* Badge Container */
+
+display: none;
+width: 20px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Icon Button */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px 6px;
+gap: 6px;
+
+width: 28px;
+height: 28px;
+min-height: 26px;
+
+background: #5D36FF;
+border: 1px solid #5D36FF;
+border-radius: 24px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Icon
+
+send, flight, paper, plane, fly, message, note, folded
+*/
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 6.25%;
+right: 6.31%;
+top: 6.25%;
+bottom: 6.25%;
+
+background: #FFFFFF;
+
+
+/* Disclaimer */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: flex-end;
+padding: 4px 16px 16px;
+gap: 10px;
+
+width: 800px;
+max-width: 800px;
+height: 32px;
+
+border-radius: 0px 0px 16px 16px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Joule uses AI, verify results. */
+
+width: 768px;
+height: 12px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 11px;
+line-height: 12px;
+/* identical to box height, or 109% */
+display: flex;
+align-items: center;
+text-align: center;
+
+/* Text/Titles and Text (32363A) */
+color: #32363A;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* 2.0 Complete Async animation new */
+
+position: absolute;
+width: 306px;
+height: 44px;
+left: 206px;
+top: 958px;
+
+
+
+/* Rectangle 1731 */
+
+position: absolute;
+visibility: hidden;
+width: 64px;
+height: 44px;
+left: 0px;
+top: 0px;
+
+background: #F5F6F7;
+border-radius: 16px 16px 16px 2px;
+
+
+/* Group 52 */
+
+position: absolute;
+width: 32px;
+height: 8px;
+left: 16px;
+top: 18px;
+
+
+
+/* Ellipse 5 */
+
+position: absolute;
+width: 8px;
+height: 8px;
+left: 16px;
+top: 18px;
+
+/* Joule Accent 4 - Morning Horizon
+
+Joule illustration elements, gradient variable, morning horizon theme
+*/
+background: #A100C2;
+opacity: 0.6;
+
+
+/* Ellipse 6 */
+
+position: absolute;
+width: 8px;
+height: 8px;
+left: 28px;
+top: 18px;
+
+/* Joule Accent 4 - Evening Horizon
+
+Joule illustration elements, gradient variable, evening horizon theme
+*/
+background: #8700B8;
+
+
+/* Ellipse 7 */
+
+position: absolute;
+width: 8px;
+height: 8px;
+left: 40px;
+top: 18px;
+
+/* Joule Accent 5 - Morning Horizon
+
+Joule icon fill, core Joule color, gradient variable, morning horizon theme
+*/
+background: #5D36FF;
+opacity: 0.6;
+
+
+/* Ellipse 11 */
+
+box-sizing: border-box;
+
+position: absolute;
+visibility: hidden;
+width: 25px;
+height: 25px;
+left: 19.5px;
+top: calc(50% - 25px/2 + 1.5px);
+
+border: 0.78125px solid #000000;
+
+
+/* Long-running Loader */
+
+position: absolute;
+width: 306px;
+height: 44px;
+left: 275px;
+top: 958px;
+
+
+
+/* Rectangle 1731 */
+
+position: absolute;
+visibility: hidden;
+width: 64px;
+height: 44px;
+left: 0px;
+top: 0px;
+
+background: #F5F6F7;
+border-radius: 16px 16px 16px 2px;
+
+
+/* Loading chat bubble (three-dots) */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 18px 15px;
+gap: 10px;
+isolation: isolate;
+
+position: absolute;
+width: 64px;
+height: 44px;
+left: 0px;
+top: 0px;
+
+
+
+/* Rectangle 1728 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 64px;
+height: 44px;
+left: 0px;
+top: 0px;
+
+border-radius: 16px 16px 16px 2px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Group 52 */
+
+width: 34px;
+height: 8px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Ellipse L */
+
+position: absolute;
+width: 8px;
+height: 8px;
+left: calc(50% - 8px/2 - 13px);
+top: calc(50% - 8px/2);
+
+/* Joule Accent 4 - Morning Horizon
+
+Joule illustration elements, gradient variable, morning horizon theme
+*/
+background: #A100C2;
+opacity: 0.2;
+
+
+/* Ellipse M */
+
+position: absolute;
+width: 8px;
+height: 8px;
+left: calc(50% - 8px/2);
+top: calc(50% - 8px/2);
+
+/* Joule Accent 4 - Morning Horizon
+
+Joule illustration elements, gradient variable, morning horizon theme
+*/
+background: #A100C2;
+opacity: 0.4;
+
+
+/* Ellipse R */
+
+position: absolute;
+width: 8px;
+height: 8px;
+left: calc(50% - 8px/2 + 13px);
+top: calc(50% - 8px/2);
+
+/* Joule theme - morning
+
+Gradient for Joule welcome screen
+*/
+background: linear-gradient(180deg, #5D36FF 7.58%, #A100C2 100%);
+opacity: 0.6;
+
+
+/* Scroll to Bottom Button appear/Idle */
+
+position: absolute;
+width: 32px;
+height: 32px;
+left: 538px;
+top: 1082px;
+
+/* Shadow 0 */
+filter: drop-shadow(0px 2px 8px rgba(0, 0, 0, 0.1)) drop-shadow(0px 0px 1px rgba(0, 0, 0, 0.1));
+
+
+/* Show More Button/Show More Button idle */
+
+position: absolute;
+width: 10px;
+height: 10px;
+left: calc(50% - 10px/2);
+bottom: 0px;
+
+opacity: 0;
+
+
+/* BG */
+
+position: absolute;
+visibility: hidden;
+height: 8.12px;
+left: 9.38%;
+right: 9.38%;
+top: 5px;
+
+background: #5D36FF;
+opacity: 0.1;
+
+
+/* Ellipse 2 */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: #FFFFFF;
+border: 2px solid #5D36FF;
+
+
+/* arrow-bottom
+
+arrow bottom, down
+*/
+
+position: absolute;
+height: 5px;
+left: 25%;
+right: 25%;
+top: 8px;
+
+
+
+/* Icon */
+
+position: absolute;
+left: 18.76%;
+right: 18.76%;
+top: 6.25%;
+bottom: 6.25%;
+
+background: #5D36FF;
+opacity: 0;
+
+
+/* Scroll to Bottom Button appear/Idle */
+
+position: absolute;
+width: 32px;
+height: 32px;
+left: 1042px;
+top: 699px;
+
+/* Shadow 0 */
+filter: drop-shadow(0px 2px 8px rgba(0, 0, 0, 0.1)) drop-shadow(0px 0px 1px rgba(0, 0, 0, 0.1));
+
+
+/* Show More Button/Show More Button idle */
+
+position: absolute;
+width: 10px;
+height: 10px;
+left: calc(50% - 10px/2);
+bottom: 0px;
+
+opacity: 0;
+
+
+/* BG */
+
+position: absolute;
+visibility: hidden;
+height: 8.12px;
+left: 9.38%;
+right: 9.38%;
+top: 5px;
+
+background: #5D36FF;
+opacity: 0.1;
+
+
+/* Ellipse 2 */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: #FFFFFF;
+border: 2px solid #5D36FF;
+
+
+/* arrow-bottom
+
+arrow bottom, down
+*/
+
+position: absolute;
+height: 5px;
+left: 25%;
+right: 25%;
+top: 8px;
+
+
+
+/* Icon */
+
+position: absolute;
+left: 18.76%;
+right: 18.76%;
+top: 6.25%;
+bottom: 6.25%;
+
+background: #5D36FF;
+opacity: 0;
+
+
+/* Scroll to Bottom Button appear/Visible */
+
+position: absolute;
+width: 32px;
+height: 32px;
+left: 378px;
+top: 970px;
+
+/* Shadow 0 */
+filter: drop-shadow(0px 2px 8px rgba(0, 0, 0, 0.1)) drop-shadow(0px 0px 1px rgba(0, 0, 0, 0.1));
+
+
+/* Show More Button */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+
+
+/* BG */
+
+position: absolute;
+height: 26px;
+left: 9.38%;
+right: 9.38%;
+top: 5px;
+
+background: #5D36FF;
+filter: blur(5px);
+
+
+/* Ellipse 2 */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: #FFFFFF;
+border: 2px solid #5D36FF;
+
+
+/* arrow-bottom
+
+arrow bottom, down
+*/
+
+position: absolute;
+height: 16px;
+left: 25%;
+right: 25%;
+top: 8px;
+
+
+
+/* Icon */
+
+position: absolute;
+left: 18.76%;
+right: 18.76%;
+top: 6.25%;
+bottom: 6.25%;
+
+background: #5D36FF;
+
+
+/* Scroll to Bottom Button/Hover */
+
+position: absolute;
+width: 32px;
+height: 32px;
+left: 428px;
+top: 970px;
+
+/* Shadow 2 */
+filter: drop-shadow(0px 10px 30px rgba(0, 0, 0, 0.3)) drop-shadow(0px 0px 1px rgba(0, 0, 0, 0.15));
+
+
+/* Show More Button/Show More Button idle */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+
+
+/* BG */
+
+position: absolute;
+height: 26px;
+left: 9.38%;
+right: 9.38%;
+top: 5px;
+
+background: #5D36FF;
+filter: blur(5px);
+
+
+/* Ellipse 2 */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: #FFFFFF;
+border: 2px solid #5D36FF;
+
+
+/* arrow-bottom
+
+arrow bottom, down
+*/
+
+position: absolute;
+height: 16px;
+left: 25%;
+right: 25%;
+top: 8px;
+
+
+
+/* Icon */
+
+position: absolute;
+left: 18.76%;
+right: 18.76%;
+top: 6.25%;
+bottom: 6.25%;
+
+background: #5D36FF;
+
+
+/* Setting item */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+padding: 16px;
+gap: 10px;
+
+position: absolute;
+width: 446px;
+height: 44px;
+left: 517px;
+top: 964px;
+
+background: #FFFFFF;
+
+
+/* Theme */
+
+margin: 0 auto;
+width: 414px;
+height: 16px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 16px;
+/* identical to box height */
+display: flex;
+align-items: center;
+
+color: #1D2D3E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Settings Dialog for Standalone Joule */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+position: absolute;
+width: 1600px;
+height: 900px;
+left: 173px;
+top: 1072px;
+
+background: rgba(0, 0, 0, 0.6);
+
+
+/* Settings for Standalone Joule */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+isolation: isolate;
+
+width: 478px;
+height: 408px;
+
+background: #FFFFFF;
+/* Shadow/sapContent_Shadow3
+
+Content Shadow Level 3
+*/
+box-shadow: 0px 0px 0px 1px rgba(34, 53, 72, 0.48), 0px 20px 80px rgba(34, 53, 72, 0.25);
+border-radius: 12px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Header */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 7px 16px;
+gap: 9px;
+
+width: 478px;
+height: 40px;
+min-height: 40px;
+
+background: #FFFFFF;
+/* Container/sapContent_HeaderShadow */
+box-shadow: 0px 2px 2px rgba(34, 53, 72, 0.05), inset 0px -1px 0px #D9D9D9;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Header */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 10px;
+
+width: 446px;
+height: 26px;
+min-height: 26px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Title */
+
+width: 404px;
+height: 18px;
+
+/* H5/Bold
+
+sapFontHeader5Size
+*/
+font-family: '72';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 18px;
+
+color: #1D2D3E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Button
+
+<p>Use Icon Buttons with well known icon metaphors and tooltips. Ensure a touch area with 44px (Cozy) / 32px (Compact). This can be achieved via spacing.</p>
+*/
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 5px 8px;
+gap: 6px;
+
+width: 32px;
+height: 26px;
+min-height: 26px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* decline
+
+<p>reject, close, remove, cancel, x, decline</p>
+*/
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 18.8%;
+right: 18.8%;
+top: 18.86%;
+bottom: 18.73%;
+
+background: #0064D9;
+
+
+/* Badge Container */
+
+display: none;
+width: 20px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Subheader */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px 0px 1px;
+
+display: none;
+width: 288px;
+height: 27px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Content Container */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+width: 478px;
+height: 328px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 1;
+z-index: 1;
+
+
+/* Icon Tab Bar
+
+<p>For badges and counts use either the top level properties of the variants, or if unavailable the nested tabs.</p><p><br></p><p>Hover State for Tabs: For one click area, use Hover (Inactive). For two click area, use Hover on Text (Inactive) or Hover on Arrow (Inactive) depending on the part that should be hovered.</p>
+*/
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px 16px;
+gap: 32px;
+isolation: isolate;
+
+width: 478px;
+height: 44px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Tab Bar Overflow
+
+<p>This is a base component for a main component and should not be used directly.</p>
+*/
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+
+position: absolute;
+display: none;
+width: 72px;
+height: 24px;
+right: 16px;
+top: calc(50% - 24px/2);
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 4;
+
+
+/* First Tab
+
+<p>For badges and counts use either the top level properties of the variants, or if unavailable the nested tabs.</p><p><br></p><p>Hover State for Tabs: For one click area, use Hover (Inactive). For two click area, use Hover on Text (Inactive) or Hover on Arrow (Inactive) depending on the part that should be hovered.</p><p><br></p><p>This is a base component for a main component and should not be used directly.</p>
+*/
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: flex-end;
+align-items: center;
+padding: 0px;
+isolation: isolate;
+
+width: 58px;
+height: 44px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 3;
+
+
+/* Padding */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px 3px;
+gap: 4px;
+
+width: 58px;
+height: 44px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+margin: -3px 0px;
+z-index: 0;
+
+
+/* Text */
+
+width: 52px;
+height: 16px;
+
+/* Tab/MediumTabText */
+font-family: '72';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 16px;
+/* identical to box height */
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #0064D9;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Arrow Container */
+
+display: none;
+width: nanpx;
+height: nanpx;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Separator */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px 0px 0px 5px;
+gap: 10px;
+
+position: absolute;
+visibility: hidden;
+width: 6px;
+height: 10px;
+left: 57px;
+top: 17px;
+
+
+
+/* Arrow */
+
+position: absolute;
+visibility: hidden;
+width: 24px;
+height: 44px;
+left: 63px;
+top: 0px;
+
+
+
+/* Selection Bar */
+
+width: 58px;
+height: 3px;
+
+background: #0064D9;
+border-radius: 2px 2px 0px 0px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Badge */
+
+position: absolute;
+display: none;
+width: 6px;
+height: 6px;
+right: -5px;
+bottom: 23px;
+
+background: #AA0808;
+border: 1px solid #FFFFFF;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+z-index: 2;
+
+
+/* Second Tab
+
+<p>For badges and counts use either the top level properties of the variants, or if unavailable the nested tabs.</p><p><br></p><p>Hover State for Tabs: For one click area, use Hover (Inactive). For two click area, use Hover on Text (Inactive) or Hover on Arrow (Inactive) depending on the part that should be hovered.</p><p><br></p><p>This is a base component for a main component and should not be used directly.</p>
+*/
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: flex-end;
+align-items: center;
+padding: 0px;
+isolation: isolate;
+
+width: 110px;
+height: 44px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+z-index: 2;
+
+
+/* Padding */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px 3px;
+gap: 4px;
+
+width: 110px;
+height: 44px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Text */
+
+width: 104px;
+height: 16px;
+
+/* Tab/MediumTabText */
+font-family: '72';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 16px;
+/* identical to box height */
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #131E29;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Arrow Container */
+
+display: none;
+width: nanpx;
+height: nanpx;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Separator */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px 0px 0px 5px;
+gap: 10px;
+
+position: absolute;
+visibility: hidden;
+width: 6px;
+height: 10px;
+left: 57px;
+top: 17px;
+
+
+
+/* Arrow */
+
+position: absolute;
+visibility: hidden;
+width: 24px;
+height: 44px;
+left: 63px;
+top: 0px;
+
+
+
+/* Badge */
+
+position: absolute;
+display: none;
+width: 6px;
+height: 6px;
+right: -5px;
+top: 15px;
+
+background: #AA0808;
+border: 1px solid #FFFFFF;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Third Tab
+
+<p>For badges and counts use either the top level properties of the variants, or if unavailable the nested tabs.</p><p><br></p><p>Hover State for Tabs: For one click area, use Hover (Inactive). For two click area, use Hover on Text (Inactive) or Hover on Arrow (Inactive) depending on the part that should be hovered.</p><p><br></p><p>This is a base component for a main component and should not be used directly.</p>
+*/
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: flex-end;
+align-items: center;
+padding: 0px;
+
+display: none;
+width: 86px;
+height: 44px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Inner Shadow */
+
+position: absolute;
+left: 0px;
+right: 0px;
+top: 0px;
+bottom: 0px;
+
+background: #FFFFFF;
+/* Container/sapContent_HeaderShadow */
+box-shadow: 0px 2px 2px rgba(34, 53, 72, 0.05), inset 0px -1px 0px #D9D9D9;
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Frame 1511076953 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 2px;
+
+width: 478px;
+height: 228px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Setting item */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+padding: 16px;
+gap: 10px;
+
+width: 478px;
+height: 44px;
+
+background: #FFFFFF;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Theme */
+
+margin: 0 auto;
+width: 430px;
+height: 16px;
+
+/* MediumText/LHAuto/Regular
+
+sapFontSize 14, button, input, text, control
+*/
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 16px;
+/* identical to box height */
+display: flex;
+align-items: center;
+
+color: #1D2D3E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/*  */
+
+margin: 0 auto;
+width: 16px;
+height: 17px;
+
+font-family: 'SAP-icons';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 17px;
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #1D2D3E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Setting item */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+padding: 16px;
+gap: 10px;
+
+width: 478px;
+height: 44px;
+
+background: #FFFFFF;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Theme */
+
+margin: 0 auto;
+width: 446px;
+height: 16px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 16px;
+/* identical to box height */
+display: flex;
+align-items: center;
+
+color: #1D2D3E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Setting item */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+padding: 16px;
+gap: 10px;
+
+width: 478px;
+height: 44px;
+
+background: #FFFFFF;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Theme */
+
+margin: 0 auto;
+width: 446px;
+height: 16px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 16px;
+/* identical to box height */
+display: flex;
+align-items: center;
+
+color: #1D2D3E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Setting item */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+padding: 16px;
+gap: 10px;
+
+width: 478px;
+height: 44px;
+
+background: #FFFFFF;
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Theme */
+
+margin: 0 auto;
+width: 446px;
+height: 16px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 16px;
+/* identical to box height */
+display: flex;
+align-items: center;
+
+color: #1D2D3E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Setting item */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+padding: 16px;
+gap: 10px;
+
+width: 478px;
+height: 44px;
+
+background: #FFFFFF;
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Theme */
+
+margin: 0 auto;
+width: 446px;
+height: 16px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 16px;
+/* identical to box height */
+display: flex;
+align-items: center;
+
+color: #1D2D3E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* setting item */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: flex-start;
+padding: 10px;
+gap: 10px;
+
+display: none;
+width: 446px;
+height: 40px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Footer */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+align-items: center;
+padding: 7px 16px;
+gap: 8px;
+
+width: 478px;
+height: 40px;
+
+background: #FFFFFF;
+border-top: 1px solid #D9D9D9;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+z-index: 2;
+
+
+/* First Action
+
+<p>Use Primary, Secondary and Tertiary actions in accordance with the SAP product standard. Ensure a touch area with 44px (Cozy) / 32px (Compact). This can be achieved via spacing.</p>
+*/
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 5px 8px;
+gap: 6px;
+
+width: 49px;
+height: 26px;
+min-height: 26px;
+
+background: #0070F2;
+border: 1px solid #0070F2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Icon
+
+globe, world, geographical, earth, planet, international, global
+*/
+
+display: none;
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Text */
+
+width: 33px;
+height: 16px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 16px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+/* Button/Emphasized/sapButton_Emphasized_TextShadow */
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Badge Container */
+
+display: none;
+width: 20px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Second Action
+
+<p>Use Primary, Secondary and Tertiary actions in accordance with the SAP product standard. Ensure a touch area with 44px (Cozy) / 32px (Compact). This can be achieved via spacing.</p>
+*/
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 5px 8px;
+gap: 6px;
+
+width: 59px;
+height: 26px;
+min-height: 26px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Icon
+
+globe, world, geographical, earth, planet, international, global
+*/
+
+display: none;
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Text */
+
+width: 43px;
+height: 16px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 16px;
+/* identical to box height */
+
+color: #0064D9;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Badge Container */
+
+display: none;
+width: 20px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Third Action
+
+<p>Use Primary, Secondary and Tertiary actions in accordance with the SAP product standard. Ensure a touch area with 44px (Cozy) / 32px (Compact). This can be achieved via spacing.</p>
+*/
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 5px 8px;
+gap: 6px;
+
+display: none;
+width: 57px;
+height: 26px;
+min-height: 26px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Fourth Action
+
+<p>Use Primary, Secondary and Tertiary actions in accordance with the SAP product standard. Ensure a touch area with 44px (Cozy) / 32px (Compact). This can be achieved via spacing.</p>
+*/
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 5px 8px;
+gap: 6px;
+
+display: none;
+width: 57px;
+height: 26px;
+min-height: 26px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* resize-corner
+
+resize, dialog, corner
+*/
+
+position: absolute;
+display: none;
+width: 16px;
+height: 16px;
+right: 3px;
+bottom: 195px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+z-index: 3;
+
+
+/* Settings for Standalone Joule */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+isolation: isolate;
+
+position: absolute;
+width: 478px;
+height: 408px;
+left: 1853px;
+top: 1080px;
+
+background: #FFFFFF;
+/* Shadow/sapContent_Shadow3
+
+Content Shadow Level 3
+*/
+box-shadow: 0px 0px 0px 1px rgba(34, 53, 72, 0.48), 0px 20px 80px rgba(34, 53, 72, 0.25);
+border-radius: 12px;
+
+
+/* Header */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 7px 16px;
+gap: 9px;
+
+width: 478px;
+height: 40px;
+min-height: 40px;
+
+background: #FFFFFF;
+/* Container/sapContent_HeaderShadow */
+box-shadow: 0px 2px 2px rgba(34, 53, 72, 0.05), inset 0px -1px 0px #D9D9D9;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Header */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 10px;
+
+width: 446px;
+height: 26px;
+min-height: 26px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Title */
+
+width: 404px;
+height: 18px;
+
+/* H5/Bold
+
+sapFontHeader5Size
+*/
+font-family: '72';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 18px;
+
+color: #1D2D3E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Button
+
+<p>Use Icon Buttons with well known icon metaphors and tooltips. Ensure a touch area with 44px (Cozy) / 32px (Compact). This can be achieved via spacing.</p>
+*/
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 5px 8px;
+gap: 6px;
+
+width: 32px;
+height: 26px;
+min-height: 26px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* decline
+
+<p>reject, close, remove, cancel, x, decline</p>
+*/
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 18.8%;
+right: 18.8%;
+top: 18.86%;
+bottom: 18.73%;
+
+background: #0064D9;
+
+
+/* Badge Container */
+
+display: none;
+width: 20px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Subheader */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px 0px 1px;
+
+display: none;
+width: 288px;
+height: 27px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Content Container */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+width: 478px;
+height: 328px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 1;
+z-index: 1;
+
+
+/* Icon Tab Bar
+
+<p>For badges and counts use either the top level properties of the variants, or if unavailable the nested tabs.</p><p><br></p><p>Hover State for Tabs: For one click area, use Hover (Inactive). For two click area, use Hover on Text (Inactive) or Hover on Arrow (Inactive) depending on the part that should be hovered.</p>
+*/
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px 16px;
+gap: 32px;
+isolation: isolate;
+
+width: 478px;
+height: 44px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Tab Bar Overflow
+
+<p>This is a base component for a main component and should not be used directly.</p>
+*/
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+
+position: absolute;
+display: none;
+width: 72px;
+height: 24px;
+right: 16px;
+top: calc(50% - 24px/2);
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 4;
+
+
+/* First Tab
+
+<p>For badges and counts use either the top level properties of the variants, or if unavailable the nested tabs.</p><p><br></p><p>Hover State for Tabs: For one click area, use Hover (Inactive). For two click area, use Hover on Text (Inactive) or Hover on Arrow (Inactive) depending on the part that should be hovered.</p><p><br></p><p>This is a base component for a main component and should not be used directly.</p>
+*/
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: flex-end;
+align-items: center;
+padding: 0px;
+isolation: isolate;
+
+width: 58px;
+height: 44px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 3;
+
+
+/* Padding */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px 3px;
+gap: 4px;
+
+width: 58px;
+height: 44px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+margin: -3px 0px;
+z-index: 0;
+
+
+/* Text */
+
+width: 52px;
+height: 16px;
+
+/* Tab/MediumTabText */
+font-family: '72';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 16px;
+/* identical to box height */
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #0064D9;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Arrow Container */
+
+display: none;
+width: nanpx;
+height: nanpx;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Separator */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px 0px 0px 5px;
+gap: 10px;
+
+position: absolute;
+visibility: hidden;
+width: 6px;
+height: 10px;
+left: 57px;
+top: 17px;
+
+
+
+/* Arrow */
+
+position: absolute;
+visibility: hidden;
+width: 24px;
+height: 44px;
+left: 63px;
+top: 0px;
+
+
+
+/* Selection Bar */
+
+width: 58px;
+height: 3px;
+
+background: #0064D9;
+border-radius: 2px 2px 0px 0px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Badge */
+
+position: absolute;
+display: none;
+width: 6px;
+height: 6px;
+right: -5px;
+bottom: 23px;
+
+background: #AA0808;
+border: 1px solid #FFFFFF;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+z-index: 2;
+
+
+/* Second Tab
+
+<p>For badges and counts use either the top level properties of the variants, or if unavailable the nested tabs.</p><p><br></p><p>Hover State for Tabs: For one click area, use Hover (Inactive). For two click area, use Hover on Text (Inactive) or Hover on Arrow (Inactive) depending on the part that should be hovered.</p><p><br></p><p>This is a base component for a main component and should not be used directly.</p>
+*/
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: flex-end;
+align-items: center;
+padding: 0px;
+isolation: isolate;
+
+width: 110px;
+height: 44px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+z-index: 2;
+
+
+/* Padding */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px 3px;
+gap: 4px;
+
+width: 110px;
+height: 44px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Text */
+
+width: 104px;
+height: 16px;
+
+/* Tab/MediumTabText */
+font-family: '72';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 16px;
+/* identical to box height */
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #131E29;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Arrow Container */
+
+display: none;
+width: nanpx;
+height: nanpx;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Separator */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px 0px 0px 5px;
+gap: 10px;
+
+position: absolute;
+visibility: hidden;
+width: 6px;
+height: 10px;
+left: 57px;
+top: 17px;
+
+
+
+/* Arrow */
+
+position: absolute;
+visibility: hidden;
+width: 24px;
+height: 44px;
+left: 63px;
+top: 0px;
+
+
+
+/* Badge */
+
+position: absolute;
+display: none;
+width: 6px;
+height: 6px;
+right: -5px;
+top: 15px;
+
+background: #AA0808;
+border: 1px solid #FFFFFF;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Third Tab
+
+<p>For badges and counts use either the top level properties of the variants, or if unavailable the nested tabs.</p><p><br></p><p>Hover State for Tabs: For one click area, use Hover (Inactive). For two click area, use Hover on Text (Inactive) or Hover on Arrow (Inactive) depending on the part that should be hovered.</p><p><br></p><p>This is a base component for a main component and should not be used directly.</p>
+*/
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: flex-end;
+align-items: center;
+padding: 0px;
+
+display: none;
+width: 86px;
+height: 44px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Inner Shadow */
+
+position: absolute;
+left: 0px;
+right: 0px;
+top: 0px;
+bottom: 0px;
+
+background: #FFFFFF;
+/* Container/sapContent_HeaderShadow */
+box-shadow: 0px 2px 2px rgba(34, 53, 72, 0.05), inset 0px -1px 0px #D9D9D9;
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Frame 1511076953 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 2px;
+
+width: 478px;
+height: 228px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Setting item */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+padding: 16px;
+gap: 10px;
+
+width: 478px;
+height: 44px;
+
+background: #FFFFFF;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Theme */
+
+margin: 0 auto;
+width: 430px;
+height: 16px;
+
+/* MediumText/LHAuto/Regular
+
+sapFontSize 14, button, input, text, control
+*/
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 16px;
+/* identical to box height */
+display: flex;
+align-items: center;
+
+color: #1D2D3E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/*  */
+
+margin: 0 auto;
+width: 16px;
+height: 17px;
+
+font-family: 'SAP-icons';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 17px;
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #1D2D3E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Setting item */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+padding: 16px;
+gap: 10px;
+
+width: 478px;
+height: 44px;
+
+background: #FFFFFF;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Theme */
+
+margin: 0 auto;
+width: 446px;
+height: 16px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 16px;
+/* identical to box height */
+display: flex;
+align-items: center;
+
+color: #1D2D3E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Setting item */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+padding: 16px;
+gap: 10px;
+
+width: 478px;
+height: 44px;
+
+background: #FFFFFF;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Theme */
+
+margin: 0 auto;
+width: 446px;
+height: 16px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 16px;
+/* identical to box height */
+display: flex;
+align-items: center;
+
+color: #1D2D3E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Setting item */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+padding: 16px;
+gap: 10px;
+
+width: 478px;
+height: 44px;
+
+background: #FFFFFF;
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Theme */
+
+margin: 0 auto;
+width: 446px;
+height: 16px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 16px;
+/* identical to box height */
+display: flex;
+align-items: center;
+
+color: #1D2D3E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Setting item */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+padding: 16px;
+gap: 10px;
+
+width: 478px;
+height: 44px;
+
+background: #FFFFFF;
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Theme */
+
+margin: 0 auto;
+width: 446px;
+height: 16px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 16px;
+/* identical to box height */
+display: flex;
+align-items: center;
+
+color: #1D2D3E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* setting item */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: flex-start;
+padding: 10px;
+gap: 10px;
+
+display: none;
+width: 446px;
+height: 40px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Footer */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+align-items: center;
+padding: 7px 16px;
+gap: 8px;
+
+width: 478px;
+height: 40px;
+
+background: #FFFFFF;
+border-top: 1px solid #D9D9D9;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+z-index: 2;
+
+
+/* First Action
+
+<p>Use Primary, Secondary and Tertiary actions in accordance with the SAP product standard. Ensure a touch area with 44px (Cozy) / 32px (Compact). This can be achieved via spacing.</p>
+*/
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 5px 8px;
+gap: 6px;
+
+width: 49px;
+height: 26px;
+min-height: 26px;
+
+background: #0070F2;
+border: 1px solid #0070F2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Icon
+
+globe, world, geographical, earth, planet, international, global
+*/
+
+display: none;
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Text */
+
+width: 33px;
+height: 16px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 16px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+/* Button/Emphasized/sapButton_Emphasized_TextShadow */
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Badge Container */
+
+display: none;
+width: 20px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Second Action
+
+<p>Use Primary, Secondary and Tertiary actions in accordance with the SAP product standard. Ensure a touch area with 44px (Cozy) / 32px (Compact). This can be achieved via spacing.</p>
+*/
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 5px 8px;
+gap: 6px;
+
+width: 59px;
+height: 26px;
+min-height: 26px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Icon
+
+globe, world, geographical, earth, planet, international, global
+*/
+
+display: none;
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Text */
+
+width: 43px;
+height: 16px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 16px;
+/* identical to box height */
+
+color: #0064D9;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Badge Container */
+
+display: none;
+width: 20px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Third Action
+
+<p>Use Primary, Secondary and Tertiary actions in accordance with the SAP product standard. Ensure a touch area with 44px (Cozy) / 32px (Compact). This can be achieved via spacing.</p>
+*/
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 5px 8px;
+gap: 6px;
+
+display: none;
+width: 57px;
+height: 26px;
+min-height: 26px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Fourth Action
+
+<p>Use Primary, Secondary and Tertiary actions in accordance with the SAP product standard. Ensure a touch area with 44px (Cozy) / 32px (Compact). This can be achieved via spacing.</p>
+*/
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 5px 8px;
+gap: 6px;
+
+display: none;
+width: 57px;
+height: 26px;
+min-height: 26px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* resize-corner
+
+resize, dialog, corner
+*/
+
+position: absolute;
+display: none;
+width: 16px;
+height: 16px;
+right: 3px;
+bottom: 195px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+z-index: 3;
+
+
+/* Skeleton/ Carousel (default) */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 130px 143px;
+gap: 10px;
+isolation: isolate;
+
+position: absolute;
+width: 387px;
+height: 384px;
+left: 151px;
+top: 2030px;
+
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+
+/* picture
+
+picture, photo, photograph, shot, image
+*/
+
+position: absolute;
+width: 100px;
+height: 100px;
+left: 143px;
+top: 32px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 6.25%;
+right: 6.25%;
+top: 6.25%;
+bottom: 6.25%;
+
+background: rgba(226, 226, 226, 0.6);
+
+
+/* Frame 1511076978 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+position: absolute;
+width: 363px;
+height: 90px;
+left: 12px;
+top: 168px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Frame 1511076972 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 14px;
+
+width: 363px;
+height: 22px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 1511076971 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+align-items: flex-start;
+align-content: flex-start;
+padding: 0px;
+gap: 10px 7px;
+
+width: 363px;
+height: 22px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+width: 120px;
+height: 22px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Rectangle 2 */
+
+box-sizing: border-box;
+
+width: 75px;
+height: 22px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+width: 295px;
+height: 12px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Rectangle 2 */
+
+box-sizing: border-box;
+
+width: 229px;
+height: 12px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Rectangle 3 */
+
+box-sizing: border-box;
+
+width: 256px;
+height: 12px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Frame 1511076988 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+position: absolute;
+width: 150px;
+height: 22px;
+left: 119px;
+top: 294px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+z-index: 2;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+width: 150px;
+height: 22px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 1511076989 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 12px;
+
+position: absolute;
+width: 78px;
+height: 10px;
+left: 155px;
+top: 352px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+z-index: 3;
+
+
+/* Ellipse 14 */
+
+width: 10px;
+height: 10px;
+
+background: #D9D9D9;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Ellipse 15 */
+
+width: 5px;
+height: 5px;
+
+background: #D9D9D9;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Ellipse 16 */
+
+width: 5px;
+height: 5px;
+
+background: #D9D9D9;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Ellipse 17 */
+
+width: 5px;
+height: 5px;
+
+background: #D9D9D9;
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Ellipse 18 */
+
+width: 5px;
+height: 5px;
+
+background: #D9D9D9;
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* Skeleton/ Carousel (Fullscreen) */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+align-items: flex-start;
+align-content: flex-start;
+padding: 0px;
+gap: 16px;
+
+position: absolute;
+width: 790px;
+height: 434px;
+left: 570px;
+top: 2030px;
+
+
+
+/* Frame 1511076987 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 130px 143px;
+gap: 10px;
+isolation: isolate;
+
+width: 387px;
+height: 384px;
+
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* picture
+
+picture, photo, photograph, shot, image
+*/
+
+position: absolute;
+width: 100px;
+height: 100px;
+left: 143px;
+top: 32px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 6.25%;
+right: 6.25%;
+top: 6.25%;
+bottom: 6.25%;
+
+background: rgba(226, 226, 226, 0.6);
+
+
+/* Frame 1511076978 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+position: absolute;
+width: 363px;
+height: 90px;
+left: 12px;
+top: 168px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Frame 1511076972 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 14px;
+
+width: 363px;
+height: 22px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 1511076971 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+align-items: flex-start;
+align-content: flex-start;
+padding: 0px;
+gap: 10px 7px;
+
+width: 363px;
+height: 22px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+width: 120px;
+height: 22px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Rectangle 2 */
+
+box-sizing: border-box;
+
+width: 75px;
+height: 22px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+width: 295px;
+height: 12px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Rectangle 2 */
+
+box-sizing: border-box;
+
+width: 229px;
+height: 12px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Rectangle 3 */
+
+box-sizing: border-box;
+
+width: 256px;
+height: 12px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Frame 1511076988 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+position: absolute;
+width: 150px;
+height: 22px;
+left: 119px;
+top: 294px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+z-index: 2;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+width: 150px;
+height: 22px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 1511076988 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 130px 143px;
+gap: 10px;
+isolation: isolate;
+
+width: 387px;
+height: 384px;
+
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* picture
+
+picture, photo, photograph, shot, image
+*/
+
+position: absolute;
+width: 100px;
+height: 100px;
+left: 143px;
+top: 32px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 6.25%;
+right: 6.25%;
+top: 6.25%;
+bottom: 6.25%;
+
+background: rgba(226, 226, 226, 0.6);
+
+
+/* Frame 1511076978 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+position: absolute;
+width: 363px;
+height: 90px;
+left: 12px;
+top: 168px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Frame 1511076972 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 14px;
+
+width: 363px;
+height: 22px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 1511076971 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+align-items: flex-start;
+align-content: flex-start;
+padding: 0px;
+gap: 10px 7px;
+
+width: 363px;
+height: 22px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+width: 120px;
+height: 22px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Rectangle 2 */
+
+box-sizing: border-box;
+
+width: 75px;
+height: 22px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+width: 295px;
+height: 12px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Rectangle 2 */
+
+box-sizing: border-box;
+
+width: 229px;
+height: 12px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Rectangle 3 */
+
+box-sizing: border-box;
+
+width: 256px;
+height: 12px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Frame 1511076988 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+position: absolute;
+width: 150px;
+height: 22px;
+left: 119px;
+top: 294px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+z-index: 2;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+width: 150px;
+height: 22px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 1511076990 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 12px 356px;
+gap: 10px;
+
+width: 790px;
+height: 34px;
+
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Frame 1511076989 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 12px;
+
+width: 78px;
+height: 10px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Ellipse 14 */
+
+width: 10px;
+height: 10px;
+
+background: #D9D9D9;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Ellipse 15 */
+
+width: 5px;
+height: 5px;
+
+background: #D9D9D9;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Ellipse 16 */
+
+width: 5px;
+height: 5px;
+
+background: #D9D9D9;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Ellipse 17 */
+
+width: 5px;
+height: 5px;
+
+background: #D9D9D9;
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Ellipse 18 */
+
+width: 5px;
+height: 5px;
+
+background: #D9D9D9;
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* Skeleton/ List Loader Card (Default) */
+
+position: absolute;
+width: 385px;
+height: 139px;
+left: 146px;
+top: 2516px;
+
+
+
+/* Rectangle 2 */
+
+box-sizing: border-box;
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+
+/* Group 2 */
+
+position: absolute;
+left: 4.29%;
+right: 2.21%;
+top: 11.91%;
+bottom: 10.07%;
+
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+position: absolute;
+left: 4.29%;
+right: 79.09%;
+top: 14.07%;
+bottom: 39.57%;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+position: absolute;
+left: 22.99%;
+right: 41.95%;
+top: 14.07%;
+bottom: 69.78%;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+position: absolute;
+left: 82.73%;
+right: 2.21%;
+top: 11.91%;
+bottom: 64.75%;
+
+background: rgba(226, 226, 226, 0.4);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+position: absolute;
+left: 22.99%;
+right: 21.69%;
+top: 37.41%;
+bottom: 46.44%;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+position: absolute;
+left: 22.99%;
+right: 21.69%;
+top: 60.43%;
+bottom: 10.07%;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+
+/* Skeleton/ List Loader Card (fullscreen) */
+
+position: absolute;
+width: 600px;
+height: 139px;
+left: 581px;
+top: 2516px;
+
+
+
+/* Rectangle 2 */
+
+box-sizing: border-box;
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+
+/* Group 2 */
+
+position: absolute;
+left: 2.67%;
+right: 2.83%;
+top: 11.51%;
+bottom: 10.79%;
+
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+position: absolute;
+left: 2.67%;
+right: 86.67%;
+top: 13.67%;
+bottom: 40.29%;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+position: absolute;
+left: 14.67%;
+right: 62.83%;
+top: 13.67%;
+bottom: 70.5%;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+position: absolute;
+left: 87.5%;
+right: 2.83%;
+top: 11.51%;
+bottom: 65.47%;
+
+background: rgba(226, 226, 226, 0.4);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+position: absolute;
+left: 14.67%;
+right: 49.83%;
+top: 36.69%;
+bottom: 47.48%;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+position: absolute;
+left: 14.62%;
+right: 49.88%;
+top: 59.71%;
+bottom: 10.79%;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+
+/* Skeleton/ Media Card (default) */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 16px 12px;
+gap: 10px;
+isolation: isolate;
+
+position: absolute;
+width: 387px;
+height: 264px;
+left: 151px;
+top: 2719px;
+
+
+
+/* Frame 1511076978 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+width: 363px;
+height: 42px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Frame 1511076972 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 14px;
+
+width: 363px;
+height: 22px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 1511076971 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+align-items: flex-start;
+align-content: flex-start;
+padding: 0px;
+gap: 10px 7px;
+
+width: 363px;
+height: 22px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+width: 77px;
+height: 22px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Rectangle 2 */
+
+box-sizing: border-box;
+
+width: 75px;
+height: 22px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+width: 181px;
+height: 12px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 1511076977 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+width: 363px;
+height: 32px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+width: 340px;
+height: 8px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Rectangle 25 */
+
+box-sizing: border-box;
+
+width: 363px;
+height: 8px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Rectangle 26 */
+
+box-sizing: border-box;
+
+width: 350px;
+height: 8px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Frame 1511076982 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 130px 143px;
+gap: 10px;
+isolation: isolate;
+
+position: absolute;
+width: 387px;
+height: 264px;
+left: 0px;
+top: 0px;
+
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+z-index: 2;
+
+
+/* play
+
+play
+*/
+
+position: absolute;
+width: 100px;
+height: 100px;
+left: 143px;
+top: 132px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: rgba(226, 226, 226, 0.6);
+
+
+/* Skeleton/ Media Card (fullscreen) */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 16px 12px;
+gap: 10px;
+isolation: isolate;
+
+position: absolute;
+width: 600px;
+height: 264px;
+left: 663px;
+top: 2719px;
+
+
+
+/* Frame 1511076978 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+width: 576px;
+height: 42px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Frame 1511076972 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 14px;
+
+width: 576px;
+height: 22px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 1511076971 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+align-items: flex-start;
+align-content: flex-start;
+padding: 0px;
+gap: 10px 7px;
+
+width: 363px;
+height: 22px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+width: 77px;
+height: 22px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Rectangle 2 */
+
+box-sizing: border-box;
+
+width: 75px;
+height: 22px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+width: 181px;
+height: 12px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 1511076977 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+width: 576px;
+height: 32px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+width: 539px;
+height: 8px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Rectangle 25 */
+
+box-sizing: border-box;
+
+width: 555px;
+height: 8px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Rectangle 26 */
+
+box-sizing: border-box;
+
+width: 545px;
+height: 8px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Frame 1511076982 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 130px 143px;
+gap: 10px;
+isolation: isolate;
+
+position: absolute;
+width: 600px;
+height: 264px;
+left: 0px;
+top: 0px;
+
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+z-index: 2;
+
+
+/* play
+
+play
+*/
+
+position: absolute;
+width: 100px;
+height: 100px;
+left: 250px;
+top: 132px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: rgba(226, 226, 226, 0.6);
+
+
+/* Skeleton/ Menu Selection (default) */
+
+position: absolute;
+width: 384px;
+height: 232px;
+left: 146px;
+top: 3014px;
+
+
+
+/* Frame 1511076994 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 30px 18px;
+gap: 16px;
+
+position: absolute;
+left: 0%;
+right: 41.67%;
+top: 0%;
+bottom: 21.74%;
+
+
+
+/* Frame 1511076995 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 16px;
+isolation: isolate;
+
+position: absolute;
+width: 22px;
+height: 98px;
+left: 18px;
+top: 32px;
+
+
+
+/* Frame 1511076992 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 22px;
+height: 98px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+width: 22px;
+height: 22px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Rectangle 2 */
+
+box-sizing: border-box;
+
+width: 22px;
+height: 22px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Rectangle 3 */
+
+box-sizing: border-box;
+
+width: 22px;
+height: 22px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 1511076988 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+position: absolute;
+width: 150px;
+height: 98px;
+left: 38px;
+top: 0px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+width: 150px;
+height: 22px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Rectangle 2 */
+
+box-sizing: border-box;
+
+width: 150px;
+height: 22px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Rectangle 3 */
+
+box-sizing: border-box;
+
+width: 150px;
+height: 22px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 1511076993 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 32px 117px;
+gap: 10px;
+isolation: isolate;
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+
+/* Rectangle 6 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 150px;
+height: 22px;
+left: 117px;
+top: 178px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Skeleton/ Menu Selection (fullscreen) */
+
+position: absolute;
+width: 600px;
+height: 232px;
+left: 581px;
+top: 3014px;
+
+
+
+/* Frame 1511076994 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 30px 18px;
+gap: 16px;
+
+position: absolute;
+left: 0%;
+right: 41.67%;
+top: 0%;
+bottom: 21.74%;
+
+
+
+/* Frame 1511076995 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 16px;
+isolation: isolate;
+
+position: absolute;
+width: 22px;
+height: 98px;
+left: 18px;
+top: 32px;
+
+
+
+/* Frame 1511076992 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 22px;
+height: 98px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+width: 22px;
+height: 22px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Rectangle 2 */
+
+box-sizing: border-box;
+
+width: 22px;
+height: 22px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Rectangle 3 */
+
+box-sizing: border-box;
+
+width: 22px;
+height: 22px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 1511076988 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+position: absolute;
+width: 150px;
+height: 98px;
+left: 38px;
+top: 0px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+width: 266px;
+height: 22px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Rectangle 2 */
+
+box-sizing: border-box;
+
+width: 266px;
+height: 22px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Rectangle 3 */
+
+box-sizing: border-box;
+
+width: 266px;
+height: 22px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Frame 1511076993 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 32px 117px;
+gap: 10px;
+isolation: isolate;
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+
+/* Rectangle 6 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 150px;
+height: 22px;
+left: calc(50% - 150px/2);
+top: 178px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Skeleton/ Object Loader Card (default) */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 16px 12px;
+gap: 30px;
+isolation: isolate;
+
+position: absolute;
+width: 387px;
+height: 262px;
+left: 151px;
+top: 3310px;
+
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+
+/* Frame 1511076972 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 14px;
+
+width: 363px;
+height: 74px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+width: 64px;
+height: 64px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 100px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 1511076971 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+align-items: flex-start;
+align-content: flex-start;
+padding: 0px;
+gap: 10px 7px;
+
+width: 213px;
+height: 74px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+width: 77px;
+height: 22px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Rectangle 2 */
+
+box-sizing: border-box;
+
+width: 75px;
+height: 22px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+width: 57px;
+height: 16px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Rectangle 3 */
+
+box-sizing: border-box;
+
+width: 117px;
+height: 16px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+width: 213px;
+height: 16px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+width: 58px;
+height: 10px;
+
+background: rgba(226, 226, 226, 0.4);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Frame 1511076975 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 253px;
+height: 78px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Frame 1511076974 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+width: 253px;
+height: 22px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+width: 120px;
+height: 22px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Rectangle 2 */
+
+box-sizing: border-box;
+
+width: 125px;
+height: 22px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 1511076973 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+align-items: flex-start;
+align-content: flex-start;
+padding: 0px;
+gap: 8px;
+
+width: 148px;
+height: 40px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+width: 90px;
+height: 16px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Rectangle 3 */
+
+box-sizing: border-box;
+
+width: 50px;
+height: 16px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+width: 120px;
+height: 16px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Rectangle 5 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 151px;
+height: 16px;
+left: 118px;
+top: 230px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+z-index: 2;
+
+
+/* Skeleton/ Object Loader Card (fullscreen) */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 16px 12px;
+gap: 30px;
+isolation: isolate;
+
+position: absolute;
+width: 600px;
+height: 262px;
+left: 581px;
+top: 3310px;
+
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+
+/* Frame 1511076972 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 14px;
+isolation: isolate;
+
+width: 576px;
+height: 74px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+width: 64px;
+height: 64px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 100px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Frame 1511076971 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+align-items: flex-start;
+align-content: flex-start;
+padding: 0px;
+gap: 10px 7px;
+
+width: 213px;
+height: 74px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+width: 77px;
+height: 22px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Rectangle 2 */
+
+box-sizing: border-box;
+
+width: 75px;
+height: 22px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+width: 57px;
+height: 16px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Rectangle 3 */
+
+box-sizing: border-box;
+
+width: 117px;
+height: 16px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+width: 213px;
+height: 16px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 58px;
+height: 10px;
+right: 0px;
+top: 0px;
+
+background: rgba(226, 226, 226, 0.4);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+z-index: 2;
+
+
+/* Frame 1511076975 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 253px;
+height: 78px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Frame 1511076974 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+width: 253px;
+height: 22px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+width: 120px;
+height: 22px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Rectangle 2 */
+
+box-sizing: border-box;
+
+width: 125px;
+height: 22px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 1511076973 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+align-items: flex-start;
+align-content: flex-start;
+padding: 0px;
+gap: 8px;
+
+width: 148px;
+height: 40px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+width: 90px;
+height: 16px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Rectangle 3 */
+
+box-sizing: border-box;
+
+width: 50px;
+height: 16px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Rectangle 1 */
+
+box-sizing: border-box;
+
+width: 120px;
+height: 16px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Rectangle 5 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 151px;
+height: 16px;
+left: 224px;
+top: 230px;
+
+background: rgba(226, 226, 226, 0.6);
+border: 1px solid #E2E2E2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+z-index: 2;
+
+
+/* Joule Shell Bar Icon */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+
+position: absolute;
+width: 36px;
+height: 36px;
+left: 163px;
+top: 3667px;
+
+
+
+/* Shell Bar Icon/Morning Horizon */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+
+width: 36px;
+height: 36px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Theme=Morning Horizon, State=Regular, Active=false
+
+<p>Use Icon Buttons with well known icon metaphors and tooltips. Ensure a touch area with 44px (Cozy) / 32px (Compact). This can be achieved via spacing.</p>
+*/
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px;
+gap: 6px;
+isolation: isolate;
+
+width: 36px;
+height: 36px;
+min-height: 36px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Icon
+
+<p>artificial intelligence, voice recognition, npl, NPL, assistant, chatbot, machine learning, ai, digital, assistance, virtual, intelligence, conversational ai, contextual understanding, artificial, machine</p>
+*/
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: -0.01%;
+right: 0.02%;
+top: 0%;
+bottom: 0%;
+
+/* Shell/sapShell_InteractiveTextColor
+
+1D2D3E
+*/
+background: #1D2D3E;
+
+
+/* Button Badge */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px 5px;
+gap: 10px;
+
+position: absolute;
+display: none;
+width: 26px;
+height: 16px;
+right: -4px;
+top: -4px;
+
+background: #AA0808;
+border: 1px solid #AA0808;
+border-radius: 16px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Sparkling icon (animated) */
+
+position: absolute;
+width: 120px;
+height: 120px;
+left: 261px;
+top: 3666px;
+
+
+
+/* Diamond */
+
+position: absolute;
+left: 20%;
+right: 11.67%;
+top: 30.83%;
+bottom: 1.67%;
+
+background: #FFFFFF;
+
+
+/* Star 3 */
+
+position: absolute;
+left: 77%;
+right: 8.25%;
+top: 16.75%;
+bottom: 68.75%;
+
+background: #FFFFFF;
+
+
+/* Star 2 */
+
+position: absolute;
+left: 24%;
+right: 54.25%;
+top: 0%;
+bottom: 78.25%;
+
+background: #FFFFFF;
+
+
+/* Star 1 */
+
+position: absolute;
+left: 6.5%;
+right: 79%;
+top: 21.75%;
+bottom: 63.5%;
+
+background: #FFFFFF;
+
+
+/* Sparkling icon (static) */
+
+position: absolute;
+width: 480px;
+height: 480px;
+left: 381px;
+top: 3603px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 77%;
+right: 8.25%;
+top: 16.75%;
+bottom: 68.75%;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 6.5%;
+right: 79%;
+top: 21.75%;
+bottom: 63.5%;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 24%;
+right: 54.25%;
+top: 0%;
+bottom: 78.25%;
+
+background: #FFFFFF;
+
+
+/* Exclude */
+
+position: absolute;
+width: 364.63px;
+height: 324.57px;
+left: 80.73px;
+top: 150.06px;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 52.64%;
+right: 21.46%;
+top: 39.9%;
+bottom: 34.2%;
+
+background: #005DBB;
+
+
+/* Vector 1 */
+
+position: absolute;
+left: 15.95%;
+right: 6.35%;
+top: 31.26%;
+bottom: -0.33%;
+
+background: #FFFFFF;
+border-radius: 12px;
+
+
+/* Carousel */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+position: absolute;
+width: 768px;
+height: 834px;
+max-height: 840px;
+left: 146px;
+top: 4205px;
+
+
+
+/* carousel */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 0px;
+
+width: 768px;
+height: 834px;
+max-height: 840px;
+
+background: #FFFFFF;
+/* Shadow/sapContent_Shadow0
+
+Content Shadow Level 0
+*/
+box-shadow: 0px 0px 2px rgba(34, 54, 73, 0.2), 0px 2px 4px rgba(34, 54, 73, 0.2);
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* card container */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 8px;
+
+width: 768px;
+height: 778px;
+max-height: 784px;
+overflow-x: scroll;
+
+background: #EAECEE;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* items */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+width: 752px;
+height: 762px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* item 1 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 372px;
+height: 762px;
+
+background: #FFFFFF;
+/* Shadow/sapContent_Shadow0
+
+Content Shadow Level 0
+*/
+box-shadow: 0px 0px 2px rgba(34, 54, 73, 0.2), 0px 2px 4px rgba(34, 54, 73, 0.2);
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Placeholder Image */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+width: 372px;
+height: 137px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 2018776133 */
+
+width: 372px;
+height: 137px;
+
+background: url(Frame 2018776133.png);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Header */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 16px 16px 8px;
+gap: 10px;
+
+width: 372px;
+height: 110px;
+
+background: #FFFFFF;
+border-radius: 16px 16px 0px 0px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Header Content */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 340px;
+height: 86px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* product
+
+product, commodity, goods, stock, merchandise, package
+*/
+
+display: none;
+width: 38px;
+height: 38px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Header Content Text */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+width: 340px;
+height: 86px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* Title */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+width: 340px;
+height: 18px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Card Title */
+
+width: 285px;
+height: 18px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 18px;
+/* identical to box height, or 112% */
+
+color: #1D2D3E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Status */
+
+width: 45px;
+height: 14px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 14px;
+/* identical to box height, or 117% */
+display: flex;
+align-items: center;
+text-align: right;
+
+color: #256F3A;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Card Subtitle */
+
+width: 340px;
+height: 20px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+/* identical to box height, or 143% */
+
+color: #556B82;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Card Description */
+
+width: 340px;
+height: 40px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+/* or 143% */
+
+color: #556B82;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Content */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 16px 16px 6px;
+gap: 12px;
+
+width: 372px;
+height: 393px;
+
+background: #FFFFFF;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Detail Section Title */
+
+width: 340px;
+height: 20px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 20px;
+/* identical to box height, or 125% */
+
+color: #1D2D3E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Short label */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+width: 340px;
+height: 165px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 1511076953 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 2px;
+
+width: 340px;
+height: 165px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Brand */
+
+width: 340px;
+height: 20px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+/* identical to box height, or 143% */
+
+color: #556B82;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Oculus */
+
+width: 340px;
+height: 143px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+/* or 143% */
+
+color: #1D2D3E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Short label */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+width: 340px;
+height: 162px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 1511076953 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 2px;
+
+width: 340px;
+height: 162px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Brand */
+
+width: 340px;
+height: 20px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+/* identical to box height, or 143% */
+
+color: #556B82;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Oculus */
+
+width: 340px;
+height: 140px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+/* or 143% */
+
+color: #1D2D3E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Short label */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+display: none;
+width: 352px;
+height: 42px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Short label */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+display: none;
+width: 352px;
+height: 42px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Carousel Footer */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 6px 1px;
+gap: 1px;
+
+width: 372px;
+height: 122px;
+
+background: #FFFFFF;
+border-radius: 0px 0px 8px 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Button/No-Icon */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 10px;
+
+width: 370px;
+height: 36px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Inner */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 12px;
+gap: 4px;
+
+width: 79px;
+height: 32px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Button */
+
+width: 55px;
+height: 24px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 24px;
+/* identical to box height, or 171% */
+text-align: center;
+
+color: #0064D9;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Button/No-Icon */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 10px;
+
+width: 370px;
+height: 36px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Inner */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 12px;
+gap: 4px;
+
+width: 79px;
+height: 32px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Button */
+
+width: 55px;
+height: 24px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 24px;
+/* identical to box height, or 171% */
+text-align: center;
+
+color: #0064D9;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Button/No-Icon */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 10px;
+
+width: 370px;
+height: 36px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Inner */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 12px;
+gap: 4px;
+
+width: 79px;
+height: 32px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Button */
+
+width: 55px;
+height: 24px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 24px;
+/* identical to box height, or 171% */
+text-align: center;
+
+color: #0064D9;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* item 2 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 372px;
+height: 762px;
+
+background: #FFFFFF;
+/* Shadow/sapContent_Shadow0
+
+Content Shadow Level 0
+*/
+box-shadow: 0px 0px 2px rgba(34, 54, 73, 0.2), 0px 2px 4px rgba(34, 54, 73, 0.2);
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* Placeholder Image */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+width: 372px;
+height: 137px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 2018776133 */
+
+width: 372px;
+height: 137px;
+
+background: url(Frame 2018776133.png);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Header */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 16px 16px 8px;
+gap: 10px;
+
+width: 372px;
+height: 110px;
+
+background: #FFFFFF;
+border-radius: 16px 16px 0px 0px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Header Content */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 340px;
+height: 86px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* product
+
+product, commodity, goods, stock, merchandise, package
+*/
+
+display: none;
+width: 38px;
+height: 38px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Header Content Text */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+width: 340px;
+height: 86px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* Title */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+width: 340px;
+height: 18px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Card Title */
+
+width: 285px;
+height: 18px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 18px;
+/* identical to box height, or 112% */
+
+color: #1D2D3E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Status */
+
+width: 45px;
+height: 14px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 14px;
+/* identical to box height, or 117% */
+display: flex;
+align-items: center;
+text-align: right;
+
+color: #256F3A;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Card Subtitle */
+
+width: 340px;
+height: 20px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+/* identical to box height, or 143% */
+
+color: #556B82;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Card Description */
+
+width: 340px;
+height: 40px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+/* or 143% */
+
+color: #556B82;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Content */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 16px 16px 6px;
+gap: 12px;
+
+width: 372px;
+height: 393px;
+
+background: #FFFFFF;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Detail Section Title */
+
+width: 340px;
+height: 20px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 20px;
+/* identical to box height, or 125% */
+
+color: #1D2D3E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Short label */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+width: 340px;
+height: 165px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 1511076953 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 2px;
+
+width: 340px;
+height: 165px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Brand */
+
+width: 340px;
+height: 20px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+/* identical to box height, or 143% */
+
+color: #556B82;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Oculus */
+
+width: 340px;
+height: 143px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+/* or 143% */
+
+color: #1D2D3E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Short label */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+width: 340px;
+height: 162px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 1511076953 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 2px;
+
+width: 340px;
+height: 162px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Brand */
+
+width: 340px;
+height: 20px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+/* identical to box height, or 143% */
+
+color: #556B82;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Oculus */
+
+width: 340px;
+height: 140px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+/* or 143% */
+
+color: #1D2D3E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Short label */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+display: none;
+width: 352px;
+height: 42px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Short label */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+display: none;
+width: 352px;
+height: 42px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Carousel Footer */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 6px 1px;
+gap: 1px;
+
+width: 372px;
+height: 122px;
+
+background: #FFFFFF;
+border-radius: 0px 0px 8px 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Button/No-Icon */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 10px;
+
+width: 370px;
+height: 36px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Inner */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 12px;
+gap: 4px;
+
+width: 79px;
+height: 32px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Button */
+
+width: 55px;
+height: 24px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 24px;
+/* identical to box height, or 171% */
+text-align: center;
+
+color: #0064D9;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Button/No-Icon */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 10px;
+
+width: 370px;
+height: 36px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Inner */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 12px;
+gap: 4px;
+
+width: 79px;
+height: 32px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Button */
+
+width: 55px;
+height: 24px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 24px;
+/* identical to box height, or 171% */
+text-align: center;
+
+color: #0064D9;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Button/No-Icon */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 10px;
+
+width: 370px;
+height: 36px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Inner */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 12px;
+gap: 4px;
+
+width: 79px;
+height: 32px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Button */
+
+width: 55px;
+height: 24px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 24px;
+/* identical to box height, or 171% */
+text-align: center;
+
+color: #0064D9;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Page Indicator
+
+To reorder the pagination dots, select the dots and change the selected state.
+*/
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+isolation: isolate;
+
+width: 768px;
+height: 56px;
+min-height: 56px;
+
+background: #FFFFFF;
+border-top: 1px solid #E5E5E5;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Dots */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 128px;
+height: 8px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Page Indicator Dots */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px 0px;
+
+width: 16px;
+height: 8px;
+
+border-radius: 1000px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Dot */
+
+box-sizing: border-box;
+
+width: 4px;
+height: 4px;
+
+background: #556B81;
+border: 1px solid #556B81;
+border-radius: 1000px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Page Indicator Dots */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px 2px;
+
+width: 16px;
+height: 8px;
+
+border-radius: 1000px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Dot */
+
+box-sizing: border-box;
+
+width: 8px;
+height: 8px;
+
+background: #0064D9;
+border: 1px solid #0064D9;
+border-radius: 1000px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Page Indicator Dots */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px 0px;
+
+width: 16px;
+height: 8px;
+
+border-radius: 1000px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Dot */
+
+box-sizing: border-box;
+
+width: 4px;
+height: 4px;
+
+background: #556B81;
+border: 1px solid #556B81;
+border-radius: 1000px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Page Indicator Dots */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px 0px;
+
+width: 16px;
+height: 8px;
+
+border-radius: 1000px;
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Dot */
+
+box-sizing: border-box;
+
+width: 4px;
+height: 4px;
+
+background: #556B81;
+border: 1px solid #556B81;
+border-radius: 1000px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Page Indicator Dots */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px 0px;
+
+width: 16px;
+height: 8px;
+
+border-radius: 1000px;
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* Dot */
+
+box-sizing: border-box;
+
+width: 4px;
+height: 4px;
+
+background: #556B81;
+border: 1px solid #556B81;
+border-radius: 1000px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Page Indicator Dots */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px 0px;
+
+width: 16px;
+height: 8px;
+
+border-radius: 1000px;
+
+/* Inside auto layout */
+flex: none;
+order: 5;
+flex-grow: 0;
+
+
+/* Dot */
+
+box-sizing: border-box;
+
+width: 4px;
+height: 4px;
+
+background: #556B81;
+border: 1px solid #556B81;
+border-radius: 1000px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Page Indicator Dots */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px 0px;
+
+width: 16px;
+height: 8px;
+
+border-radius: 1000px;
+
+/* Inside auto layout */
+flex: none;
+order: 6;
+flex-grow: 0;
+
+
+/* Dot */
+
+box-sizing: border-box;
+
+width: 4px;
+height: 4px;
+
+background: #556B81;
+border: 1px solid #556B81;
+border-radius: 1000px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Page Indicator Dots */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px 0px;
+
+width: 16px;
+height: 8px;
+
+border-radius: 1000px;
+
+/* Inside auto layout */
+flex: none;
+order: 7;
+flex-grow: 0;
+
+
+/* Dot */
+
+box-sizing: border-box;
+
+width: 4px;
+height: 4px;
+
+background: #556B81;
+border: 1px solid #556B81;
+border-radius: 1000px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Icon Button
+
+<p>Use Icon Buttons with well known icon metaphors and tooltips. Ensure a touch area with 44px (Cozy) / 32px (Compact). This can be achieved via spacing.</p>
+*/
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 10px;
+isolation: isolate;
+
+position: absolute;
+width: 36px;
+height: 36px;
+min-height: 36px;
+left: 48px;
+top: calc(50% - 36px/2);
+
+border: 1px solid #BCC3CA;
+border-radius: 20px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Icon
+
+slim, thin, skinny, arrow, left, scroll left
+*/
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 31.25%;
+right: 31.24%;
+top: 18.74%;
+bottom: 18.75%;
+
+background: #0064D9;
+
+
+/* Button Badge */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px 5px;
+gap: 10px;
+
+position: absolute;
+display: none;
+width: 26px;
+height: 16px;
+right: -4px;
+top: -4px;
+
+background: #AA0808;
+border: 1px solid #AA0808;
+border-radius: 16px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Icon Button
+
+<p>Use Icon Buttons with well known icon metaphors and tooltips. Ensure a touch area with 44px (Cozy) / 32px (Compact). This can be achieved via spacing.</p>
+*/
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+align-items: center;
+padding: 10px;
+isolation: isolate;
+
+position: absolute;
+width: 36px;
+height: 36px;
+min-height: 36px;
+right: 48px;
+top: calc(50% - 36px/2);
+
+border: 1px solid #BCC3CA;
+border-radius: 20px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+z-index: 2;
+
+
+/* Icon
+
+slim, thin, skinny, arrow, right, scroll right
+*/
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 31.24%;
+right: 31.25%;
+top: 18.76%;
+bottom: 18.75%;
+
+background: #0064D9;
+
+
+/* Button Badge */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px 5px;
+gap: 10px;
+
+position: absolute;
+display: none;
+width: 26px;
+height: 16px;
+right: -4px;
+top: -4px;
+
+background: #AA0808;
+border: 1px solid #AA0808;
+border-radius: 16px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Illustrated message > Object card */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+position: absolute;
+width: 384px;
+height: 296px;
+left: 959px;
+top: 4226px;
+
+/* Main/sapBaseColor
+
+FFFFFF
+*/
+background: #FFFFFF;
+/* CxD/Grey/S */
+box-shadow: 0px 0px 2px rgba(91, 115, 139, 0.16), 0px 4px 8px rgba(91, 115, 139, 0.16);
+border-radius: 16px;
+
+
+/* Illustrated Message */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 8px;
+gap: 10px;
+
+width: 384px;
+height: 296px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Content */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 8px 32px;
+gap: 8px;
+
+width: 368px;
+height: 280px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Illustration */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+width: 304px;
+height: 128px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Success Simple */
+
+box-sizing: border-box;
+
+width: 128px;
+height: 128px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Group 163139 */
+
+position: absolute;
+width: 81.75px;
+height: 124.37px;
+left: 23.13px;
+top: 1.82px;
+
+
+
+/* Ellipse 105 */
+
+position: absolute;
+width: 81.75px;
+height: 81.75px;
+left: 23.13px;
+top: 44.44px;
+
+/* Illustrative/sapContent_Illustrative_Color8
+
+FFFFFF
+*/
+background: #FFFFFF;
+/* Illustrative/sapContent_Illustrative_Color4
+
+00144A
+*/
+border: 2px solid #00144A;
+
+
+/* Mask group */
+
+position: absolute;
+width: 81.75px;
+height: 81.75px;
+left: 23.13px;
+top: 44.44px;
+
+
+
+/* Ellipse 106 */
+
+position: absolute;
+width: 81.75px;
+height: 81.75px;
+left: 23.13px;
+top: 44.44px;
+
+/* Illustrative/sapContent_Illustrative_Color8
+
+FFFFFF
+*/
+background: #FFFFFF;
+
+
+/* Line 28 */
+
+position: absolute;
+width: 88.25px;
+height: 0px;
+left: 34.67px;
+top: 97.16px;
+
+/* Illustrative/sapContent_Illustrative_Color6
+
+D5DADD
+*/
+border: 12.4962px solid #D5DADD;
+
+
+/* Line 29 */
+
+position: absolute;
+width: 87.46px;
+height: 0px;
+left: 23.13px;
+top: 109.44px;
+
+/* Illustrative/sapContent_Illustrative_Color6
+
+D5DADD
+*/
+border: 4.60385px solid #D5DADD;
+
+
+/* Line 26 */
+
+position: absolute;
+width: 101.74px;
+height: 0px;
+left: 13.13px;
+top: 74.37px;
+
+/* Illustrative/sapContent_Illustrative_Color6
+
+D5DADD
+*/
+border: 7.23462px solid #D5DADD;
+
+
+/* Line 30 */
+
+position: absolute;
+width: 101.74px;
+height: 0px;
+left: 8.86px;
+top: 122.81px;
+
+/* Illustrative/sapContent_Illustrative_Color6
+
+D5DADD
+*/
+border: 16.4423px solid #D5DADD;
+
+
+/* Line 22 */
+
+position: absolute;
+width: 95.87px;
+height: 0px;
+left: 18.82px;
+top: 63.93px;
+
+/* Illustrative/sapContent_Illustrative_Color6
+
+D5DADD
+*/
+border: 13.1539px solid #D5DADD;
+
+
+/* Ellipse 111 */
+
+position: absolute;
+width: 7.22px;
+height: 7.22px;
+left: 50.03px;
+top: 73.53px;
+
+/* Illustrative/sapContent_Illustrative_Color8
+
+FFFFFF
+*/
+background: #FFFFFF;
+
+
+/* Ellipse 113 */
+
+position: absolute;
+width: 7.22px;
+height: 7.22px;
+left: 76.2px;
+top: 106.3px;
+
+/* Illustrative/sapContent_Illustrative_Color8
+
+FFFFFF
+*/
+background: #FFFFFF;
+
+
+/* Ellipse 112 */
+
+position: absolute;
+width: 18.91px;
+height: 10.33px;
+left: 66.75px;
+top: 59.09px;
+
+/* Illustrative/sapContent_Illustrative_Color8
+
+FFFFFF
+*/
+background: #FFFFFF;
+
+
+/* Subtract */
+
+position: absolute;
+width: 67.99px;
+height: 77.3px;
+left: 36.88px;
+top: 48.89px;
+
+/* Illustrative/sapContent_Illustrative_Color5
+
+5B738B
+*/
+background: #A9B4BE;
+
+
+/* Ellipse 106 */
+
+position: absolute;
+width: 81.75px;
+height: 81.75px;
+left: 23.13px;
+top: 44.44px;
+
+/* Illustrative/sapContent_Illustrative_Color8
+
+FFFFFF
+*/
+background: #FFFFFF;
+
+
+/* Ellipse 107 */
+
+position: absolute;
+width: 81.75px;
+height: 81.75px;
+left: 14.57px;
+top: 38.59px;
+
+/* Illustrative/sapContent_Illustrative_Color8
+
+FFFFFF
+*/
+background: #FFFFFF;
+
+
+/* Group 163135 */
+
+position: absolute;
+width: 40.45px;
+height: 57.89px;
+left: 58.99px;
+top: 1.82px;
+
+
+
+/* Ellipse 114 */
+
+position: absolute;
+width: 10.01px;
+height: 6.44px;
+left: 58.99px;
+top: 53.26px;
+
+/* Illustrative/sapContent_Illustrative_Color5
+
+5B738B
+*/
+background: #A9B4BE;
+
+
+/* Line 16 */
+
+position: absolute;
+width: 54.67px;
+height: 0px;
+left: 62.4px;
+top: 1.82px;
+
+/* Illustrative/sapContent_Illustrative_Color4
+
+00144A
+*/
+border: 4px solid #00144A;
+transform: rotate(90deg);
+
+
+/* sapIllus BrandColorSecondary */
+
+position: absolute;
+width: 33.49px;
+height: 31.61px;
+left: calc(50% - 33.49px/2 + 18.7px);
+top: calc(50% - 31.61px/2 - 44px);
+
+/* Illustrative/sapContent_Illustrative_Color3
+
+F58B00
+*/
+background: #F58B00;
+
+
+/* Text */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px 0px 8px;
+gap: 8px;
+
+width: 304px;
+height: 94px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* title */
+
+width: 304px;
+height: 46px;
+
+/* H4/Bold
+
+sapFontHeader4Size
+*/
+font-family: '72';
+font-style: normal;
+font-weight: 700;
+font-size: 20px;
+line-height: 23px;
+text-align: center;
+
+/* Container/sapGroup_TitleTextColor */
+color: #1D2D3E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Body Text */
+
+width: 304px;
+height: 32px;
+
+/* MediumText/LHAuto/Regular
+
+sapFontSize 14, button, input, text, control
+*/
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 16px;
+text-align: center;
+
+/* Text/sapTextColor */
+color: #1D2D3E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Button */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 8px;
+gap: 8px;
+
+width: 265px;
+height: 26px;
+
+/* Button/Emphasized/sapButton_Emphasized_Background
+
+0070F2
+*/
+background: #0070F2;
+/* Button/Emphasized/sapButton_Emphasized_BorderColor
+
+0070F2
+*/
+border: 1px solid #0070F2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Button */
+
+width: 249px;
+height: 16px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 16px;
+/* identical to box height */
+
+/* Button/Emphasized/sapButton_Emphasized_TextColor */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Menu Selection */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 4px;
+gap: 1px;
+
+position: absolute;
+width: 384px;
+min-width: 384px;
+max-width: 600px;
+height: 299px;
+left: 1023px;
+top: 3629px;
+
+/* Main/sapBaseColor
+
+FFFFFF
+*/
+background: #FFFFFF;
+/* Shadow/sapContent_Shadow0
+
+Content Shadow Level 0
+*/
+box-shadow: 0px 0px 2px rgba(34, 54, 73, 0.2), 0px 2px 4px rgba(34, 54, 73, 0.2);
+border-radius: 8px;
+
+
+/* Container */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 3px;
+
+width: 376px;
+height: 291px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Button container */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 3px;
+
+width: 376px;
+height: 242px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Button/Icon-Left */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+width: 376px;
+height: 46px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Inner */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 12px 4px 29px;
+gap: 8px;
+
+width: 212px;
+height: 32px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* editor/list-bulleted */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 16.67%;
+right: 16.67%;
+top: 22.92%;
+bottom: 22.92%;
+
+/* Icon/sapContent_IconColor
+
+1D2D3E
+*/
+background: #1D2D3E;
+
+
+/* Share */
+
+width: 139px;
+height: 16px;
+
+/* MediumText/LHAuto/Regular
+
+sapFontSize 14, button, input, text, control
+*/
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 16px;
+/* identical to box height */
+text-align: center;
+
+/* Text/sapTextColor */
+color: #1D2D3E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Button/Icon-Left */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+width: 376px;
+height: 46px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Inner */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 12px 4px 29px;
+gap: 8px;
+
+width: 212px;
+height: 32px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* editor/list-bulleted */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 16.67%;
+right: 16.67%;
+top: 22.92%;
+bottom: 22.92%;
+
+/* Icon/sapContent_IconColor
+
+1D2D3E
+*/
+background: #1D2D3E;
+
+
+/* Share */
+
+width: 139px;
+height: 16px;
+
+/* MediumText/LHAuto/Regular
+
+sapFontSize 14, button, input, text, control
+*/
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 16px;
+/* identical to box height */
+text-align: center;
+
+/* Text/sapTextColor */
+color: #1D2D3E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Button/Icon-Left */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+width: 376px;
+height: 46px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Inner */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 12px 4px 29px;
+gap: 8px;
+
+width: 212px;
+height: 32px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* editor/list-bulleted */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 16.67%;
+right: 16.67%;
+top: 22.92%;
+bottom: 22.92%;
+
+/* Icon/sapContent_IconColor
+
+1D2D3E
+*/
+background: #1D2D3E;
+
+
+/* Share */
+
+width: 139px;
+height: 16px;
+
+/* MediumText/LHAuto/Regular
+
+sapFontSize 14, button, input, text, control
+*/
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 16px;
+/* identical to box height */
+text-align: center;
+
+/* Text/sapTextColor */
+color: #1D2D3E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Button/Icon-Left */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+width: 376px;
+height: 46px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Inner */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 12px 4px 29px;
+gap: 8px;
+
+width: 212px;
+height: 32px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* editor/list-bulleted */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 16.67%;
+right: 16.67%;
+top: 22.92%;
+bottom: 22.92%;
+
+/* Icon/sapContent_IconColor
+
+1D2D3E
+*/
+background: #1D2D3E;
+
+
+/* Share */
+
+width: 139px;
+height: 16px;
+
+/* MediumText/LHAuto/Regular
+
+sapFontSize 14, button, input, text, control
+*/
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 16px;
+/* identical to box height */
+text-align: center;
+
+/* Text/sapTextColor */
+color: #1D2D3E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Button/Icon-Left */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+width: 376px;
+height: 46px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Inner */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 12px 4px 29px;
+gap: 8px;
+
+width: 212px;
+height: 32px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* editor/list-bulleted */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 16.67%;
+right: 16.67%;
+top: 22.92%;
+bottom: 22.92%;
+
+/* Icon/sapContent_IconColor
+
+1D2D3E
+*/
+background: #1D2D3E;
+
+
+/* Share */
+
+width: 139px;
+height: 16px;
+
+/* MediumText/LHAuto/Regular
+
+sapFontSize 14, button, input, text, control
+*/
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 16px;
+/* identical to box height */
+text-align: center;
+
+/* Text/sapTextColor */
+color: #1D2D3E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Footer container */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 10px;
+
+width: 376px;
+height: 46px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Button/No-Icon */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 10px;
+
+width: 376px;
+height: 46px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Inner */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 12px;
+gap: 4px;
+
+width: 89px;
+height: 32px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Button */
+
+width: 65px;
+height: 24px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 24px;
+/* identical to box height, or 171% */
+text-align: center;
+
+/* Button/Standard/sapButton_TextColor */
+color: #0064D9;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Quick replies */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 8px 2px;
+gap: 8px;
+
+position: absolute;
+width: 385px;
+height: 116px;
+left: 1506px;
+top: 3642px;
+
+
+
+/* Frame 1511076952 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+width: 272px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Quick replies - row */
+
+width: 132px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Button/Quick reply */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 8px;
+gap: 4px;
+
+position: absolute;
+width: 132px;
+height: 28px;
+left: 0px;
+top: 0px;
+
+/* Main/sapBaseColor
+
+FFFFFF
+*/
+background: #FFFFFF;
+/* CxD/Blue/S */
+box-shadow: 0px 0px 2px rgba(27, 144, 255, 0.16), 0px 4px 8px rgba(27, 144, 255, 0.16);
+border-radius: 16px;
+
+
+/* Maximum size - 32 characters with space */
+
+width: 116px;
+height: 20px;
+
+/* CxD/Standard */
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+/* identical to box height, or 143% */
+text-align: center;
+
+/* Button/Lite/sapButton_Lite_Hover_TextColor */
+color: #0064D9;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Quick replies - row */
+
+width: 132px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Button/Quick reply */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 8px;
+gap: 4px;
+
+position: absolute;
+width: 132px;
+height: 28px;
+left: 140px;
+top: 0px;
+
+/* Main/sapBaseColor
+
+FFFFFF
+*/
+background: #FFFFFF;
+/* CxD/Blue/S */
+box-shadow: 0px 0px 2px rgba(27, 144, 255, 0.16), 0px 4px 8px rgba(27, 144, 255, 0.16);
+border-radius: 16px;
+
+
+/* Maximum size - 32 characters with space */
+
+width: 116px;
+height: 20px;
+
+/* CxD/Standard */
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+/* identical to box height, or 143% */
+text-align: center;
+
+/* Button/Lite/sapButton_Lite_Hover_TextColor */
+color: #0064D9;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 1511076952 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+width: 272px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Quick replies - row */
+
+width: 132px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Button/Quick reply */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 8px;
+gap: 4px;
+
+position: absolute;
+width: 132px;
+height: 28px;
+left: 0px;
+top: 0px;
+
+/* Main/sapBaseColor
+
+FFFFFF
+*/
+background: #FFFFFF;
+/* CxD/Blue/S */
+box-shadow: 0px 0px 2px rgba(27, 144, 255, 0.16), 0px 4px 8px rgba(27, 144, 255, 0.16);
+border-radius: 16px;
+
+
+/* Maximum size - 32 characters with space */
+
+width: 116px;
+height: 20px;
+
+/* CxD/Standard */
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+/* identical to box height, or 143% */
+text-align: center;
+
+/* Button/Lite/sapButton_Lite_Hover_TextColor */
+color: #0064D9;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Quick replies - row */
+
+width: 132px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Button/Quick reply */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 8px;
+gap: 4px;
+
+position: absolute;
+width: 132px;
+height: 28px;
+left: 140px;
+top: 0px;
+
+/* Main/sapBaseColor
+
+FFFFFF
+*/
+background: #FFFFFF;
+/* CxD/Blue/S */
+box-shadow: 0px 0px 2px rgba(27, 144, 255, 0.16), 0px 4px 8px rgba(27, 144, 255, 0.16);
+border-radius: 16px;
+
+
+/* Maximum size - 32 characters with space */
+
+width: 116px;
+height: 20px;
+
+/* CxD/Standard */
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+/* identical to box height, or 143% */
+text-align: center;
+
+/* Button/Lite/sapButton_Lite_Hover_TextColor */
+color: #0064D9;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 1511076952 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+width: 132px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Quick replies - row */
+
+width: 132px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Button/Quick reply */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 8px;
+gap: 4px;
+
+position: absolute;
+width: 132px;
+height: 28px;
+left: 0px;
+top: 0px;
+
+/* Main/sapBaseColor
+
+FFFFFF
+*/
+background: #FFFFFF;
+/* CxD/Blue/S */
+box-shadow: 0px 0px 2px rgba(27, 144, 255, 0.16), 0px 4px 8px rgba(27, 144, 255, 0.16);
+border-radius: 16px;
+
+
+/* Maximum size - 32 characters with space */
+
+width: 116px;
+height: 20px;
+
+/* CxD/Standard */
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+/* identical to box height, or 143% */
+text-align: center;
+
+/* Button/Lite/sapButton_Lite_Hover_TextColor */
+color: #0064D9;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Standalone Joule */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+isolation: isolate;
+
+position: absolute;
+width: 1600px;
+height: 1024px;
+left: 61px;
+top: 5133px;
+
+border-radius: 16px;
+
+
+/* Frame 2018776105 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 1600px;
+height: 1024px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Chrome Header V2 */
+
+width: 1600px;
+height: 79px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Toolbar */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 53.16%;
+bottom: 0%;
+
+
+
+/* background */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 53.16%;
+bottom: 0%;
+
+
+
+/* background */
+
+position: absolute;
+height: 37px;
+left: 0px;
+right: 0px;
+top: 42px;
+
+background: #FFFFFF;
+
+
+/* separator */
+
+position: absolute;
+height: 0.5px;
+left: 0px;
+right: 0px;
+top: 78.5px;
+
+background: #B6B6B6;
+
+
+/* _Circle Button */
+
+position: absolute;
+width: 28px;
+height: 28px;
+left: 7px;
+top: 46px;
+
+border-radius: 50px;
+
+
+/* _icons/back */
+
+position: absolute;
+left: 17.86%;
+right: 17.86%;
+top: 17.86%;
+bottom: 17.86%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 16.67%;
+right: 11.11%;
+top: 13.89%;
+bottom: 13.89%;
+
+background: #606367;
+
+
+/* _Circle Button */
+
+position: absolute;
+width: 28px;
+height: 28px;
+left: 39px;
+top: 46px;
+
+opacity: 0.4;
+border-radius: 50px;
+
+
+/* _icons/forward */
+
+position: absolute;
+left: 17.86%;
+right: 17.86%;
+top: 17.86%;
+bottom: 17.86%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 16.67%;
+right: 11.11%;
+top: 13.89%;
+bottom: 13.89%;
+
+background: #606367;
+transform: rotate(-180deg);
+
+
+/* _Circle Button */
+
+position: absolute;
+width: 28px;
+height: 28px;
+left: 72px;
+top: 46px;
+
+border-radius: 50px;
+
+
+/* _icons/refresh */
+
+position: absolute;
+left: 17.86%;
+right: 17.86%;
+top: 17.86%;
+bottom: 17.86%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 11.11%;
+right: 13.89%;
+top: 16.67%;
+bottom: 11.11%;
+
+background: #606367;
+
+
+/* address-bar */
+
+position: absolute;
+left: 6.75%;
+right: 6.75%;
+top: 58.23%;
+bottom: 6.33%;
+
+
+
+/* address-bar-background */
+
+position: absolute;
+height: 28px;
+left: 108px;
+right: 108px;
+top: 46px;
+
+background: #F1F3F4;
+border-radius: 14px;
+
+
+/* secure-icon */
+
+position: absolute;
+width: 7.55px;
+height: 10.5px;
+left: 121.21px;
+top: 55px;
+
+background: #606367;
+
+
+/* Text Clipping Frame */
+
+position: absolute;
+height: 28px;
+left: 140px;
+right: 175px;
+top: 46px;
+
+
+
+/* url */
+
+position: absolute;
+width: 110px;
+height: 17px;
+left: 0px;
+top: 6px;
+
+font-family: 'Roboto';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 16px;
+/* identical to box height */
+display: flex;
+align-items: center;
+
+color: #202124;
+
+
+
+/* _Rectangle Rounded Button
+
+Favorite button in Chrome toolbar
+*/
+
+position: absolute;
+width: 32px;
+height: 24px;
+right: 142px;
+top: 48px;
+
+
+
+/* Rectangle 4 */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+border-radius: 12px;
+
+
+/* _icons/ios_share */
+
+position: absolute;
+left: 25%;
+right: 25%;
+top: 16.67%;
+bottom: 16.67%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 16.67%;
+right: 16.67%;
+top: 4.17%;
+bottom: 4.17%;
+
+background: #606367;
+
+
+/* _Chrome Favorite Button
+
+Favorite button in Chrome toolbar
+*/
+
+position: absolute;
+width: 31px;
+height: 24px;
+right: 110px;
+top: 48px;
+
+
+
+/* Rectangle 4 */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: #F1F3F4;
+border-radius: 12px;
+
+
+/* _icons/star_border */
+
+position: absolute;
+left: 25%;
+right: 25%;
+top: 16.67%;
+bottom: 16.67%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.33%;
+bottom: 12.5%;
+
+background: #606367;
+
+
+/* _Circle Button */
+
+position: absolute;
+width: 28px;
+height: 28px;
+right: 72px;
+top: 46px;
+
+border-radius: 50px;
+
+
+/* _icons/extension */
+
+position: absolute;
+left: 17.86%;
+right: 17.86%;
+top: 17.86%;
+bottom: 17.86%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 12.22%;
+right: 0.28%;
+top: 4.17%;
+bottom: 8.33%;
+
+background: #606367;
+
+
+/* Avatar */
+
+position: absolute;
+width: 22px;
+height: 22px;
+right: 43px;
+top: 49px;
+
+
+
+/* Mask */
+
+box-sizing: border-box;
+
+position: absolute;
+left: 0px;
+right: 0px;
+top: 0px;
+bottom: 0px;
+
+background: #F7F7F7;
+border: 1px solid #89919A;
+
+
+/* Mask */
+
+box-sizing: border-box;
+
+position: absolute;
+left: 0px;
+right: 0px;
+top: 0px;
+bottom: 0px;
+
+background: #F7F7F7;
+border: 1px solid #ABABAB;
+
+
+/* muhammad-ruqiyaddin-wPXiwK2hvfM-unsplash 6 1 */
+
+position: absolute;
+width: 112px;
+height: 112px;
+left: 1px;
+top: 0px;
+
+background: url(muhammad-ruqiyaddin-wPXiwK2hvfM-unsplash 6.png);
+
+
+/* Avatar_Image */
+
+position: absolute;
+left: 0.89%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: url(Image.png);
+
+
+/* _Circle Button */
+
+position: absolute;
+width: 28px;
+height: 28px;
+right: 8px;
+top: 46px;
+
+border-radius: 50px;
+
+
+/* _icons/menu */
+
+position: absolute;
+left: 17.86%;
+right: 17.86%;
+top: 17.86%;
+bottom: 17.86%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 41.67%;
+right: 41.67%;
+top: 14.44%;
+bottom: 13.33%;
+
+background: #606367;
+
+
+/* Tabs */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: flex-end;
+padding: 0px 8px 0px 0px;
+
+position: absolute;
+height: 42px;
+left: 0px;
+right: 0px;
+top: 0px;
+
+background: #DFE1E5;
+
+
+/* Left */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+
+margin: 0 auto;
+width: 1079px;
+height: 34px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Traffic Lights (Catalina) */
+
+width: 86px;
+height: 34px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* close */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 12px;
+left: 21px;
+top: 8px;
+
+background: #ED6A5E;
+border: 0.5px solid #CE5347;
+box-shadow: inset 0px 0px 6px #EC6D62;
+
+
+/* minimize */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 12px;
+left: 41px;
+top: 8px;
+
+background: #F6BE4F;
+border: 0.5px solid #D6A243;
+box-shadow: inset 0px 0px 6px #F5C451;
+
+
+/* fullscreen */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 12px;
+left: 61px;
+top: 8px;
+
+background: #62C554;
+border: 0.5px solid #58A942;
+box-shadow: inset 0px 0px 6px #68CC58;
+
+
+/* Spacer */
+
+width: 9px;
+height: 2px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* 1-4 Tabs */
+
+width: 959px;
+height: 34px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Background */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+
+position: absolute;
+width: 273px;
+height: 34px;
+left: 0px;
+top: 0px;
+
+
+
+/* _Chrome Tab V2 */
+
+width: 239px;
+height: 34px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Browser/Tab */
+
+position: absolute;
+width: 239px;
+height: 34px;
+right: 0px;
+top: calc(50% - 34px/2);
+
+
+
+/* Right Separator */
+
+position: absolute;
+width: 1px;
+right: 0px;
+top: 23.53%;
+bottom: 20.59%;
+
+border: 1px solid #8C8E92;
+
+
+/* _Chrome Tab V2 */
+
+display: none;
+width: 239px;
+height: 34px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* _Chrome Tab V2 */
+
+display: none;
+width: 239px;
+height: 34px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* _Chrome Tab V2 */
+
+display: none;
+width: 239px;
+height: 34px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Spacer */
+
+width: 6px;
+height: 2px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* _Circle Button on Tab Bar */
+
+width: 28px;
+height: 28px;
+
+border-radius: 50px;
+
+/* Inside auto layout */
+flex: none;
+order: 5;
+flex-grow: 0;
+
+
+/* _icons/add */
+
+position: absolute;
+left: 17.86%;
+right: 17.86%;
+top: 17.86%;
+bottom: 17.86%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 16.67%;
+right: 16.67%;
+top: 16.67%;
+bottom: 16.67%;
+
+background: #383B3E;
+border-radius: 0.75px;
+
+
+/* Tabs */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+
+position: absolute;
+width: 239px;
+height: 34px;
+left: 0px;
+top: 0px;
+
+
+
+/* _Chrome Tab V2 */
+
+width: 239px;
+height: 34px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Browser/Current Tab */
+
+position: absolute;
+left: -3.77%;
+right: -3.35%;
+top: 0%;
+bottom: 0%;
+
+
+
+/* Selectable Background */
+
+position: absolute;
+height: 34px;
+left: 0px;
+right: 0px;
+top: calc(50% - 34px/2);
+
+background: #FFFFFF;
+
+
+/* Selectable Background */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: #FFFFFF;
+
+
+/* Page Title */
+
+position: absolute;
+width: 30px;
+height: 14px;
+left: 45px;
+top: calc(50% - 14px/2);
+
+font-family: 'Roboto';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 14px;
+/* identical to box height */
+
+color: #32363A;
+
+
+
+/* Text Linear Right Hide */
+
+position: absolute;
+width: 86px;
+right: 8px;
+top: 20.59%;
+bottom: 17.65%;
+
+background: linear-gradient(90deg, rgba(255, 255, 255, 0.0001) 49.85%, #FFFFFF 71.74%, #FFFFFF 100%);
+
+
+/* da
+
+<p>artificial intelligence, voice recognition, npl, NPL, assistant, chatbot, machine learning, ai, digital, assistance, virtual, intelligence, conversational ai, contextual understanding, artificial, machine</p>
+*/
+
+position: absolute;
+width: 16px;
+height: 16px;
+left: 20px;
+top: 9px;
+
+
+
+/* Icon */
+
+position: absolute;
+left: -0.01%;
+right: 0.02%;
+top: 0%;
+bottom: 0%;
+
+background: #1D2D3E;
+
+
+/* _Chrome Delete Tab Button */
+
+position: absolute;
+width: 16px;
+height: 16px;
+left: 224px;
+top: 9px;
+
+
+
+/* Ellipse 1 */
+
+position: absolute;
+visibility: hidden;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: #C4C4C4;
+
+
+/* _icons/tab-close */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+
+
+/* Vecor */
+
+position: absolute;
+left: 25%;
+right: 25%;
+top: 25%;
+bottom: 25%;
+
+background: #3D4043;
+
+
+/* _Chrome Tab V2 */
+
+display: none;
+width: 239px;
+height: 34px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* _Chrome Tab V2 */
+
+display: none;
+width: 239px;
+height: 34px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* _Chrome Tab V2 */
+
+display: none;
+width: 239px;
+height: 34px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Right */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 2px 0px;
+gap: 10px;
+
+margin: 0 auto;
+width: 28px;
+height: 32px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* _Circle Button on Tab Bar */
+
+width: 28px;
+height: 28px;
+
+border-radius: 50px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _icons/expand_more */
+
+position: absolute;
+left: 17.86%;
+right: 17.86%;
+top: 17.86%;
+bottom: 17.86%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 25%;
+right: 25%;
+top: 34.56%;
+bottom: 34.56%;
+
+background: #383B3E;
+
+
+/* Joule welcome screen */
+
+width: 1600px;
+height: 945px;
+overflow-y: scroll;
+
+/* Main/sapBaseColor
+
+FFFFFF
+*/
+background: #FFFFFF;
+/* CxD/Grey/XL */
+box-shadow: 0px 0px 2px rgba(91, 115, 139, 0.16), 0px 32px 64px rgba(91, 115, 139, 0.16);
+border-radius: 16px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Content */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 0px;
+isolation: isolate;
+
+position: absolute;
+width: 1600px;
+height: 888px;
+left: 0px;
+top: 56px;
+
+
+
+/* Panel Content */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: flex-end;
+align-items: center;
+padding: 0px 0px 16px;
+gap: 186px;
+
+width: 1600px;
+height: 651.5px;
+
+/* Assistant/sapAssistant_BackgroundGradient */
+background: linear-gradient(180deg, #5D36FF 0%, #A100C2 100%);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 1;
+z-index: 0;
+
+
+/* Frame 2018776104 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 0px;
+gap: 186px;
+
+width: 1600px;
+height: 442.8px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Sparkling icon (animated) */
+
+width: 120px;
+height: 122.8px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Diamond */
+
+position: absolute;
+left: 20%;
+right: 11.67%;
+top: 30.83%;
+bottom: 1.67%;
+
+background: #FFFFFF;
+
+
+/* Star 3 */
+
+position: absolute;
+left: 77%;
+right: 8.25%;
+top: 16.75%;
+bottom: 68.75%;
+
+background: #FFFFFF;
+
+
+/* Star 2 */
+
+position: absolute;
+left: 24%;
+right: 54.25%;
+top: 0%;
+bottom: 78.25%;
+
+background: #FFFFFF;
+
+
+/* Star 1 */
+
+position: absolute;
+left: 6.5%;
+right: 79%;
+top: 21.75%;
+bottom: 63.5%;
+
+background: #FFFFFF;
+
+
+/* Welcome message/Full Screen */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: flex-end;
+align-items: flex-start;
+padding: 0px 16px;
+gap: 4px;
+
+width: 800px;
+max-width: 800px;
+height: 134px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Hello [name] */
+
+width: 99px;
+height: 30px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 300;
+font-size: 20px;
+line-height: 30px;
+/* identical to box height, or 150% */
+display: flex;
+align-items: center;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* joule animated text */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 10px;
+
+width: 359px;
+height: 60px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* How can I */
+
+width: 176px;
+height: 60px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 300;
+font-size: 42px;
+line-height: 60px;
+/* identical to box height, or 143% */
+display: flex;
+align-items: center;
+letter-spacing: -1px;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Joule text animation */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 10px;
+
+width: 77px;
+height: 60px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* help */
+
+width: 77px;
+height: 60px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 300;
+font-size: 42px;
+line-height: 60px;
+/* identical to box height, or 143% */
+display: flex;
+align-items: center;
+letter-spacing: -1px;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* you? */
+
+width: 86px;
+height: 60px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 300;
+font-size: 42px;
+line-height: 60px;
+/* identical to box height, or 143% */
+display: flex;
+align-items: center;
+letter-spacing: -1px;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Help text message */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+width: 768px;
+height: 36px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Joule message fullscreen */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 8px 16px;
+gap: 10px;
+
+width: 436px;
+max-width: 840px;
+height: 36px;
+
+background: #EFF1F2;
+border: 1px solid #EFF1F2;
+border-radius: 8px 8px 8px 0px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Message text */
+
+width: 404px;
+height: 20px;
+
+/* Fiori Next Alpha (CUX) /14 */
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+/* identical to box height, or 143% */
+
+/* Text/Titles and Text (32363A) */
+color: #32363A;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Quick links */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 23px;
+
+display: none;
+width: 381px;
+height: 20px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Frame 1511076956 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 800px;
+height: 236.5px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* content */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 16px;
+gap: 16px;
+
+width: 800px;
+min-width: 416px;
+max-width: 1200px;
+height: 132.5px;
+overflow-y: scroll;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Text message/ Joule */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+width: 768px;
+max-width: 768px;
+height: 37px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Joule message bubble */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 8px 16px;
+
+width: 101px;
+max-width: 768px;
+height: 37px;
+
+background: #EFF1F2;
+border: 1px solid #EFF1F2;
+border-radius: 8px 8px 8px 0px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* copy */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+align-items: center;
+padding: 0px 16px;
+
+display: none;
+width: 352px;
+height: 24px;
+
+border-radius: 0px 0px 8px 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Here is a message se */
+
+width: 69px;
+height: 21px;
+
+/* MediumText/LH1.5Wrap/Regular
+
+sapFontSize 14 sapContent_LineHeight, wrapping, multi line
+*/
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 21px;
+/* identical to box height, or 150% */
+
+color: #1D2D3E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Quick replies */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 8px 2px;
+gap: 8px;
+
+width: 768px;
+max-width: 768px;
+height: 44px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 1511076952 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+align-items: flex-start;
+align-content: flex-start;
+padding: 0px;
+gap: 8px;
+
+width: 764px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Quick replies - row */
+
+width: 132px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Button/Quick reply */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 8px;
+gap: 4px;
+
+position: absolute;
+width: 132px;
+height: 28px;
+left: 0px;
+top: 0px;
+
+/* Main/sapBaseColor
+
+FFFFFF
+*/
+background: #FFFFFF;
+/* CxD/Blue/S */
+box-shadow: 0px 0px 2px rgba(27, 144, 255, 0.16), 0px 4px 8px rgba(27, 144, 255, 0.16);
+border-radius: 16px;
+
+
+/* Maximum size - 32 characters with space */
+
+width: 116px;
+height: 20px;
+
+/* CxD/Standard */
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+/* identical to box height, or 143% */
+text-align: center;
+
+/* Button/Lite/sapButton_Lite_Hover_TextColor */
+color: #0064D9;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Quick replies - row */
+
+width: 132px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Button/Quick reply */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 8px;
+gap: 4px;
+
+position: absolute;
+width: 132px;
+height: 28px;
+left: 140px;
+top: 0px;
+
+/* Main/sapBaseColor
+
+FFFFFF
+*/
+background: #FFFFFF;
+/* CxD/Blue/S */
+box-shadow: 0px 0px 2px rgba(27, 144, 255, 0.16), 0px 4px 8px rgba(27, 144, 255, 0.16);
+border-radius: 16px;
+
+
+/* Maximum size - 32 characters with space */
+
+width: 116px;
+height: 20px;
+
+/* CxD/Standard */
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+/* identical to box height, or 143% */
+text-align: center;
+
+/* Button/Lite/sapButton_Lite_Hover_TextColor */
+color: #0064D9;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Quick replies - row */
+
+width: 132px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Button/Quick reply */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 8px;
+gap: 4px;
+
+position: absolute;
+width: 132px;
+height: 28px;
+left: 280px;
+top: 0px;
+
+/* Main/sapBaseColor
+
+FFFFFF
+*/
+background: #FFFFFF;
+/* CxD/Blue/S */
+box-shadow: 0px 0px 2px rgba(27, 144, 255, 0.16), 0px 4px 8px rgba(27, 144, 255, 0.16);
+border-radius: 16px;
+
+
+/* Maximum size - 32 characters with space */
+
+width: 116px;
+height: 20px;
+
+/* CxD/Standard */
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+/* identical to box height, or 143% */
+text-align: center;
+
+/* Button/Lite/sapButton_Lite_Hover_TextColor */
+color: #0064D9;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Quick replies - row */
+
+display: none;
+width: 132px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Button/Quick reply */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 8px;
+gap: 4px;
+
+position: absolute;
+width: 132px;
+height: 28px;
+left: 420px;
+top: 0px;
+
+/* Main/sapBaseColor
+
+FFFFFF
+*/
+background: #FFFFFF;
+/* CxD/Blue/S */
+box-shadow: 0px 0px 2px rgba(27, 144, 255, 0.16), 0px 4px 8px rgba(27, 144, 255, 0.16);
+border-radius: 16px;
+
+
+/* Maximum size - 32 characters with space */
+
+width: 116px;
+height: 20px;
+
+/* CxD/Standard */
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+/* identical to box height, or 143% */
+text-align: center;
+
+/* Button/Lite/sapButton_Lite_Hover_TextColor */
+color: #0064D9;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Quick replies - row */
+
+display: none;
+width: 132px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* Button/Quick reply */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 8px;
+gap: 4px;
+
+position: absolute;
+width: 132px;
+height: 28px;
+left: 560px;
+top: 0px;
+
+/* Main/sapBaseColor
+
+FFFFFF
+*/
+background: #FFFFFF;
+/* CxD/Blue/S */
+box-shadow: 0px 0px 2px rgba(27, 144, 255, 0.16), 0px 4px 8px rgba(27, 144, 255, 0.16);
+border-radius: 16px;
+
+
+/* Maximum size - 32 characters with space */
+
+width: 116px;
+height: 20px;
+
+/* CxD/Standard */
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+/* identical to box height, or 143% */
+text-align: center;
+
+/* Button/Lite/sapButton_Lite_Hover_TextColor */
+color: #0064D9;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Input field */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: flex-end;
+align-items: flex-start;
+padding: 16px 16px 12px;
+gap: 16px;
+
+width: 800px;
+min-width: 416px;
+max-width: 800px;
+height: 72px;
+max-height: 482px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Input area */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: flex-end;
+padding: 8px;
+gap: 4px;
+
+width: 768px;
+height: 44px;
+
+/* Input/Standard/sapField_Hover_Background
+
+FFFFFF
+*/
+background: #FFFFFF;
+border: 2px solid #5D36FF;
+/* Joule_InputField_dropshadow_purple
+
+Drop shadow of Joule&#39;s purple input field
+*/
+box-shadow: 0px 0px 2px rgba(93, 54, 255, 0.16), 0px 4px 8px rgba(93, 54, 255, 0.16);
+border-radius: 20px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Text */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 5px 0px 7px 8px;
+gap: 10px;
+isolation: isolate;
+
+width: 720px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Blinking Cursor */
+
+position: absolute;
+width: 1px;
+height: 18px;
+left: 7px;
+top: 3px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Cursor */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Grey/Grey8 */
+background: #223548;
+
+
+/* Message Joule... */
+
+width: 712px;
+height: 16px;
+
+/* MediumText/LHAuto/Italic
+
+sapFontSize 14
+*/
+font-family: '72';
+font-style: italic;
+font-weight: 400;
+font-size: 14px;
+line-height: 16px;
+/* identical to box height */
+display: flex;
+align-items: center;
+
+/* Input/Standard/sapField_PlaceholderTextColor */
+color: #556B82;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 1;
+z-index: 1;
+
+
+/* Actions */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 28px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Icon Button */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px 6px;
+gap: 6px;
+
+width: 28px;
+height: 28px;
+min-height: 26px;
+
+background: #5D36FF;
+opacity: 0.4;
+border: 1px solid #5D36FF;
+border-radius: 24px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Icon
+
+send, flight, paper, plane, fly, message, note, folded
+*/
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 6.25%;
+right: 6.31%;
+top: 6.25%;
+bottom: 6.25%;
+
+background: #FFFFFF;
+
+
+/* Disclaimer */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: flex-end;
+padding: 4px 16px 16px;
+gap: 10px;
+
+width: 800px;
+max-width: 800px;
+height: 32px;
+
+border-radius: 0px 0px 16px 16px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Joule uses AI, verify results. */
+
+width: 386px;
+height: 12px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 11px;
+line-height: 12px;
+/* identical to box height, or 109% */
+display: flex;
+align-items: center;
+text-align: center;
+
+/* Text/Titles and Text (32363A) */
+color: #32363A;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* DIalog Content */
+
+position: absolute;
+display: none;
+width: 1600px;
+height: 889px;
+left: 0px;
+bottom: -1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+z-index: 2;
+
+
+/* Header for Standalone Joule */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+padding: 4px 32px;
+isolation: isolate;
+
+position: absolute;
+width: 1600px;
+height: 56px;
+left: 0px;
+top: 0px;
+
+background: #5D36FF;
+
+
+/* Title */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+
+margin: 0 auto;
+width: 1016px;
+max-width: 1016px;
+height: 36px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+z-index: 1;
+
+
+/* Menu */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px 4px 0px 0px;
+
+width: 40px;
+height: 36px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Header Buttons */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px;
+isolation: isolate;
+
+width: 36px;
+height: 36px;
+min-height: 36px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Icon
+
+menu, hamburger menu, main menu
+*/
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 12.5%;
+bottom: 12.5%;
+
+background: #FFFFFF;
+
+
+/* Attention Badge
+
+<p>This is a base component for a main component and should not be used directly.</p>
+*/
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px 5px;
+gap: 10px;
+
+position: absolute;
+display: none;
+width: 12px;
+height: 12px;
+right: -2px;
+top: -2px;
+
+/* Assistant/sapAssistant_Color2 */
+background: #A100C2;
+border: 1px solid #FFFFFF;
+border-radius: 16px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Joule icon (being evaluated - not in dev) */
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Message */
+
+width: 43px;
+height: 18px;
+
+/* LargeText/LHAuto/Bold
+
+sapFontLargeSize 16
+*/
+font-family: '72';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 18px;
+
+/* Main/sapBaseColor */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Tool Bar */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+margin: 0 auto;
+width: 80px;
+height: 36px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Overflow */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px;
+
+display: none;
+width: 36px;
+height: 36px;
+min-height: 36px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Debug (Joule developer only)
+
+<p>Use Icon Buttons with well known icon metaphors and tooltips. Ensure a touch area with 44px (Cozy) / 32px (Compact). This can be achieved via spacing.</p>
+*/
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px;
+gap: 6px;
+isolation: isolate;
+
+width: 36px;
+height: 36px;
+min-height: 36px;
+
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* indent
+
+indent, paragraph, move right, align, text edit, spacing, rich-text, arrows
+*/
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 6.23%;
+right: 6.25%;
+top: 6.25%;
+bottom: 6.25%;
+
+/* Shell/sapShellColor
+
+FFFFFF
+*/
+background: #FFFFFF;
+
+
+/* Button Badge */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px 5px;
+gap: 10px;
+
+position: absolute;
+display: none;
+width: 26px;
+height: 16px;
+right: -4px;
+top: -4px;
+
+background: #AA0808;
+border: 1px solid #AA0808;
+border-radius: 16px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Avatar+Avatar's menu */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-end;
+padding: 0px;
+gap: 10px;
+
+width: 36px;
+height: 36px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Avatar */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+align-items: flex-start;
+padding: 2px;
+
+width: 36px;
+height: 36px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Avatar
+
+<p>Always use square avatars for products, and circular avatars for people.</p><p><br></p><p>For the Person Image Avatar, you can select another person in the Fill area of the component settings by showing or hiding another image layer.</p>
+*/
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 7px 0px;
+isolation: isolate;
+
+width: 32px;
+max-width: 32px;
+height: 32px;
+max-height: 32px;
+
+background: #D1EFFF;
+border: 1px solid #D1EFFF;
+border-radius: 16px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Initials */
+
+width: 32px;
+height: 18px;
+
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 18px;
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #0057D2;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Badge */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 3px;
+gap: 10px;
+
+position: absolute;
+display: none;
+width: 18px;
+height: 18px;
+right: 0px;
+bottom: 0px;
+
+background: #0070F2;
+border: 1px solid #0070F2;
+border-radius: 100px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Avatar's Menu */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-end;
+padding: 0px;
+
+display: none;
+width: 320px;
+height: 179px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Text message/ Joule */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+position: absolute;
+width: 384px;
+max-width: 384px;
+height: 37px;
+left: 73px;
+top: 6203px;
+
+
+
+/* Joule message bubble */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 8px 16px;
+
+width: 134px;
+max-width: 384px;
+height: 37px;
+
+background: #EFF1F2;
+border: 1px solid #EFF1F2;
+border-radius: 8px 8px 8px 0px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* copy */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+align-items: center;
+padding: 0px 16px;
+
+display: none;
+width: 352px;
+height: 24px;
+
+border-radius: 0px 0px 8px 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Here is a message se */
+
+width: 102px;
+height: 21px;
+
+/* MediumText/LH1.5Wrap/Regular
+
+sapFontSize 14 sapContent_LineHeight, wrapping, multi line
+*/
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 21px;
+/* identical to box height, or 150% */
+
+color: #1D2D3E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Text message/ User */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-end;
+padding: 0px;
+gap: 10px;
+
+position: absolute;
+width: 384px;
+height: 37px;
+left: 0px;
+top: 6286px;
+
+
+
+/* User message bubble */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-end;
+padding: 8px 16px;
+gap: 10px;
+
+width: 133px;
+max-width: 268px;
+height: 37px;
+
+background: #EAE5FF;
+border: 1px solid #EAE5FF;
+border-radius: 8px 8px 0px 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Message text */
+
+width: 101px;
+max-width: 236px;
+height: 21px;
+
+/* MediumText/LH1.5Wrap/Regular
+
+sapFontSize 14 sapContent_LineHeight, wrapping, multi line
+*/
+font-family: '72';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 21px;
+/* identical to box height, or 150% */
+
+color: #1D2D3E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Timestamp */
+
+position: absolute;
+width: 384px;
+height: 20px;
+left: 552px;
+top: 6222px;
+
+
+
+/* Here is a message se */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+font-family: '72';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 20px;
+/* identical to box height, or 143% */
+text-align: center;
+
+/* Text/sapContent_LabelColor */
+color: #8396A8;
+
+
+
